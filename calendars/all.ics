@@ -222,17 +222,6 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Aurora\, IL
 END:VEVENT
 BEGIN:VEVENT
-UID:ben-devos-2027-01-22-augustanacollegeil@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270122T200000Z
-DTEND:20270122T220000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) vs Augustana College (IL)
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
- s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
- oint&range=all
-LOCATION:Fond du Lac\, WI
-END:VEVENT
-BEGIN:VEVENT
 UID:colson-pearce-2027-01-22-trineuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270122T220000Z
@@ -253,6 +242,17 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
 LOCATION:Brooklyn\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-22-augustanacollegeil@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Augustana College (IL)
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Fond du Lac\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-22-ushp@mnselectboys
@@ -476,6 +476,17 @@ SUMMARY:Colin Nathan (Vassar College) @ Rutgers-Newark
 DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
+LOCATION:Newark\, NJ
+END:VEVENT
+BEGIN:VEVENT
+UID:treysen-cornillez-2027-01-31-njit@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Treysen Cornillez (Mercy University) @ NJIT
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
 LOCATION:Newark\, NJ
 END:VEVENT
 BEGIN:VEVENT
@@ -717,6 +728,17 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
 LOCATION:Torrance\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-02-11-monroeuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270211T230000Z
+DTEND:20270212T010000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ Monroe University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:New Rochelle\, NY
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-02-11-edgewooduniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270212T010000Z
@@ -894,6 +916,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Kansas City\, MO
+END:VEVENT
+BEGIN:VEVENT
+UID:treysen-cornillez-2027-02-18-monroeuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270218T220000Z
+DTEND:20270219T000000Z
+SUMMARY:Treysen Cornillez (Mercy University) vs Monroe University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Dobbs Ferry\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-02-18-judsonil@mnselectboys
@@ -1111,6 +1144,16 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Mesa\, AZ
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-02-25-rockforduniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Rockford University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
+ ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
+LOCATION:Stevens Point\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-26-georgemason@mnselectboys
@@ -1807,6 +1850,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-03-28-robertswesleyanuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270328T160000Z
+DTEND:20270328T180000Z
+SUMMARY:Treysen Cornillez (Mercy University) vs Roberts Wesleyan University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Dobbs Ferry\, NY
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-30-saintxavieril@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270331T000000Z
@@ -2072,6 +2126,17 @@ SUMMARY:Colin Nathan (Vassar College) @ NEWMAC Championship | Semifinal
 DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
+END:VEVENT
+BEGIN:VEVENT
+UID:treysen-cornillez-2027-04-10-robertswesleyanuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270410T170000Z
+DTEND:20270410T190000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ Roberts Wesleyan University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Rochester\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-11-newmacchampionshipfinal@mnselectboys
