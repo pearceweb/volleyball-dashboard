@@ -33,9 +33,11 @@ MVB_SLUGS = ["mens-volleyball", "mvb", "mvball", "m-volley", "mvolley", "mens-vo
 SLUG_RE = re.compile(r"/sports/([^/?#]+)/")
 # Our schools to look for: schedule page of last season + names opponents use.
 TARGETS = {
-    "Long Island University": (
-        "https://www.liuathletics.com/sports/mens-volleyball/schedule/2026",
-        ["long island university", "liu"]),
+    # Mercy's first season, so no opponents of its own yet: check LIU's
+    # 2027 opponents (same region, several already play Mercy).
+    "Mercy University": (
+        "https://www.liuathletics.com/sports/mens-volleyball/schedule/2027",
+        ["mercy university", "mercy college", "mercy"]),
     "Central State University": (
         "https://maraudersports.com/sports/mens-volleyball/schedule/2026",
         ["central state"]),
