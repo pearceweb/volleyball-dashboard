@@ -203,6 +203,12 @@ def _split_into_blocks(lines):
 
 
 def _parse_block(block):
+    # The first game's block also holds whatever the page shows above the
+    # schedule (LIU's "Cornell at LIU · Wed., Dec. 2 · 7 p.m. · Brooklyn ·
+    # Buy Tickets" banner was read as the game's time and location), so
+    # start at the game's date line.
+    start = next((i for i, ln in enumerate(block) if DATE_RE.match(ln)), 0)
+    block = block[start:]
     game = {
         "date": None,
         "time": None,
