@@ -97,6 +97,15 @@ Commits go straight to `main` (no pull-request workflow).
   `build_unified_schedule.py`). Add a city to a metro area when a new
   suburb shows up.
 
+- **MN Select club tournaments**: `club_events.json` (copied by hand from
+  the club's public boys tournament spreadsheet, linked in the file — never
+  coach names) feeds a card on the All players page: next 3 events + "more",
+  and Dec 15–Jan 6 a "Home for break?" box with the events in that window.
+  The build tags a player's game (`club_event`) when a club tournament is in
+  the same city/metro that weekend ("Twin Cities"/"MN Select" = the Twin
+  Cities area; "Aurora, IL or Milwaukee, WI" checks both). Update the JSON
+  when the club's sheet changes.
+
 ## Adding a player / school
 
 1. Add the entry to `SCHOOLS` in `fetch_sidearm_schedules.py` or

@@ -170,6 +170,25 @@
     text-decoration: none;
   }
   .matchup-tag:hover { text-decoration: underline; }
+  /* MN Select club tournaments card (All players page) */
+  .club-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 20px; box-shadow: var(--card-shadow); }
+  .club-card .club-title { font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--amber); margin-bottom: 8px; }
+  .club-break { background: var(--banner); color: #fff; border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+  .club-break .hb-title { font-weight: 700; font-size: 15px; }
+  .club-break .hb-sub { font-size: 12.5px; color: rgba(255,255,255,0.85); margin: 2px 0 8px; }
+  .club-ev { display: flex; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); }
+  .club-ev:first-of-type { border-top: none; }
+  .club-ev .ev-date { flex-shrink: 0; width: 74px; font-size: 12.5px; font-weight: 600; color: var(--text-dim); }
+  .club-ev .ev-name { font-size: 14px; font-weight: 600; }
+  .club-ev .ev-where { font-size: 12.5px; color: var(--text-dim); }
+  .club-ev .ev-teams { font-size: 11.5px; color: var(--text-dim); }
+  .club-ev .tent { font-size: 10.5px; font-weight: 600; border: 1px dashed currentColor; border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+  .club-break .club-ev { border-color: rgba(255,255,255,0.25); }
+  .club-break .club-ev .ev-date, .club-break .club-ev .ev-where, .club-break .club-ev .ev-teams { color: rgba(255,255,255,0.88); }
+  .club-card details summary { cursor: pointer; font-size: 12.5px; color: var(--amber); font-weight: 600; margin-top: 6px; }
+  .club-card .club-src { font-size: 11px; color: var(--text-dim); margin-top: 8px; }
+  .club-card .club-src a { color: var(--text-dim); }
+  .club-tag { margin: 4px 0 2px; font-size: 11.5px; color: var(--text-dim); }
   .same-city-tag { margin: 4px 0 2px; font-size: 11.5px; color: var(--text-dim); }
   .same-city-tag a { color: var(--amber); font-weight: 600; text-decoration: none; }
   .same-city-tag a:hover { text-decoration: underline; }
@@ -585,6 +604,7 @@
   <div id="print-context" class="print-only"></div>
   <div id="recent-results"></div>
   <div id="next-up"></div>
+  <div id="club-events"></div>
   <div class="filter-row">
     <div class="range-controls">
       <button class="range-btn active" data-days="7">This week</button>
@@ -707,6 +727,7 @@ function renderNextUp() {
           ${matchupHtml(g)}
           ${peekHtml(g)}
         ${sameCityHtml(g)}
+        ${clubTagHtml(g)}
         </div>
         ${watch ? `<div class="next-up-watch">${watch}</div>` : ""}
       </div>
@@ -761,6 +782,65 @@ document.addEventListener("click", (e) => {
 
 function playerLink(player, school) {
   return `?player=${encodeURIComponent(`${player} - ${school}`).replace(/%20/g, "+")}&range=all`;
+}
+
+// MN Select club tournaments, from club_events.json (copied by hand from the
+// club's public boys tournament spreadsheet - no coach names).
+let clubEvents = null;
+fetch("club_events.json", { cache: "no-cache" })
+  .then(r => r.ok ? r.json() : null)
+  .then(j => { clubEvents = j; if (allGames.length) render(); })
+  .catch(() => {});
+
+function fmtRange(a, b) {
+  const o = { month: "short", day: "numeric" };
+  const da = new Date(a + "T00:00:00"), db = new Date(b + "T00:00:00");
+  if (a === b) return da.toLocaleDateString(undefined, o);
+  return da.getMonth() === db.getMonth()
+    ? `${da.toLocaleDateString(undefined, o)}–${db.getDate()}`
+    : `${da.toLocaleDateString(undefined, o)}–${db.toLocaleDateString(undefined, o)}`;
+}
+
+function clubEvHtml(e) {
+  return `<div class="club-ev"><div class="ev-date">${fmtRange(e.start, e.end)}</div><div>
+    <div class="ev-name">${escapeHtml(e.event)}${e.tentative ? '<span class="tent">tentative</span>' : ""}</div>
+    <div class="ev-where">${escapeHtml(e.location)}</div>
+    <div class="ev-teams">Teams: ${escapeHtml(e.teams)}</div></div></div>`;
+}
+
+function renderClubEvents() {
+  // All players page only: upcoming club tournaments. During the holiday
+  // break (Dec 15 - Jan 6) the boys are home, so lead with the club events
+  // they could stop by.
+  const wrap = document.getElementById("club-events");
+  if (currentPlayer || !clubEvents) { wrap.innerHTML = ""; return; }
+  const today = localTodayStr();
+  const upcoming = clubEvents.events.filter(e => e.end >= today);
+  if (!upcoming.length) { wrap.innerHTML = ""; return; }
+  const y = today.slice(0, 4), m = today.slice(5, 7);
+  const bStart = m === "01" ? `${+y - 1}-12-15` : `${y}-12-15`;
+  const bEnd = m === "01" ? `${y}-01-06` : `${+y + 1}-01-06`;
+  const inBreak = today >= bStart && today <= bEnd;
+  const breakEvents = upcoming.filter(e => e.start <= bEnd && e.end >= bStart);
+  let html = '<div class="club-card"><div class="club-title">MN Select club tournaments</div>';
+  let rest = upcoming;
+  if (inBreak && breakEvents.length) {
+    html += `<div class="club-break"><div class="hb-title">\u{1F3E0} Home for break?</div>
+      <div class="hb-sub">Stop by and catch the club teams before your season starts:</div>
+      ${breakEvents.map(clubEvHtml).join("")}</div>`;
+    rest = upcoming.filter(e => !breakEvents.includes(e));
+  }
+  const first = rest.slice(0, 3), more = rest.slice(3);
+  html += first.map(clubEvHtml).join("");
+  if (more.length) html += `<details><summary>${more.length} more tournament${more.length === 1 ? "" : "s"}</summary>${more.map(clubEvHtml).join("")}</details>`;
+  html += `<div class="club-src">From the <a href="${escapeAttr(clubEvents.source)}" target="_blank" rel="noopener">MN Select boys tournament schedule</a>.</div></div>`;
+  wrap.innerHTML = html;
+}
+
+function clubTagHtml(g) {
+  // A club tournament in the same city/metro that weekend.
+  const c = g.club_event;
+  return c ? `<div class="club-tag">\u{1F3D0} MN Select teams at ${escapeHtml(c.event)} in ${escapeHtml(c.place)} that weekend</div>` : "";
 }
 
 function sameCityHtml(g) {
@@ -874,6 +954,7 @@ function render() {
   renderBackHome();
   renderRecentResults();
   renderNextUp();
+  renderClubEvents();
   const content = document.getElementById("content");
   const rangeLabel = document.getElementById("range-label");
   const today = new Date();
@@ -1028,6 +1109,7 @@ function renderRow(g, idx) {
         ${matchupHtml(g)}
         ${peekHtml(g)}
         ${sameCityHtml(g)}
+        ${clubTagHtml(g)}
         ${calendarLink}
       </div>
       <div class="result-col">${resultHtml}</div>

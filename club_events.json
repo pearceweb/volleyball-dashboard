@@ -1,0 +1,17 @@
+{
+  "source": "https://docs.google.com/spreadsheets/d/1YGB4c7wD7EoDWX_xd6ePJn9ZXLdqdBsnnVWm7Vw3b1k/edit?gid=0#gid=0",
+  "events": [
+    {"start": "2026-12-05", "end": "2026-12-06", "event": "Boys SuperLiga League", "location": "Chicago, IL", "teams": "18-1, 17-1, 16-1, 15-1"},
+    {"start": "2026-12-05", "end": "2026-12-06", "event": "Boys Winter Qualifier", "location": "Madison, WI", "teams": "18-2, 18-3, 18-Black, 17-2, 16-2, 16-3, 14-1, 14-2"},
+    {"start": "2026-12-19", "end": "2026-12-19", "event": "MN Select Boys Tournament", "location": "MN Select", "teams": "All JO teams"},
+    {"start": "2027-01-02", "end": "2027-01-02", "event": "NL New Year Tournament", "location": "Twin Cities area", "teams": "18-1, 18-2, 18-3, 18-Black, 17-1, 17-2, 16-1, 16-2, 16-3, 15-1, 14-1", "tentative": true},
+    {"start": "2027-01-09", "end": "2027-01-10", "event": "Boys SuperLiga League", "location": "Aurora, IL or Milwaukee, WI", "teams": "18-1, 17-1, 16-1, 15-1"},
+    {"start": "2027-01-16", "end": "2027-01-18", "event": "2027 Southwest Boys Classic NQ", "location": "Anaheim, CA", "teams": "18-1, 17-1, 16-1, 15-1"},
+    {"start": "2027-01-16", "end": "2027-01-17", "event": "Asics Kansas City MLK Tournament", "location": "Kansas City, MO", "teams": "18-2, 18-3, 18-Black, 17-2, 16-2, 16-3"},
+    {"start": "2027-01-23", "end": "2027-01-24", "event": "LOVB Big City Luau", "location": "Twin Cities", "teams": "18-2, 18-3, 18-Black, 17-2, 16-2, 16-3, 14-1, 14-3, 14-Black, 12-1"},
+    {"start": "2027-01-30", "end": "2027-01-31", "event": "JVA Brew City Battle", "location": "Milwaukee, WI", "teams": "18-1, 17-1, 16-1, 15-1, 14-1"},
+    {"start": "2027-02-05", "end": "2027-02-07", "event": "Dennis Lafata", "location": "St. Louis, MO", "teams": "18-2, 18-3, 18-Black, 17-2, 16-2, 16-3, 14-1, 14-2, 14-3, 14-B"},
+    {"start": "2027-02-13", "end": "2027-02-15", "event": "Boys SuperLiga League Cup", "location": "Indianapolis, IN", "teams": "18-1, 17-1, 16-1, 15-1"},
+    {"start": "2027-02-20", "end": "2027-02-21", "event": "Dale Rhode", "location": "Milwaukee, WI", "teams": "18-1, 18-2, 17-1, 17-2, 16-1, 16-2, 15-1, 14-1, 12-1"}
+  ]
+}

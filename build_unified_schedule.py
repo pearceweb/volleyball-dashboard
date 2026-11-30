@@ -406,7 +406,13 @@ METRO_AREAS = {
     "the San Diego area": ["San Diego, CA", "El Cajon, CA", "San Marcos, CA", "La Jolla, CA"],
     "the Kansas City area": ["Kansas City, MO", "Parkville, MO", "Kansas City, KS", "Ottawa, KS"],
     "the Milwaukee area": ["Milwaukee, WI", "Kenosha, WI", "Waukesha, WI"],
+    "the St. Louis area": ["St. Louis, MO", "St Charles, MO", "St. Charles, MO", "Lebanon, IL",
+                           "Edwardsville, IL", "Belleville, IL"],
+    "the Indianapolis area": ["Indianapolis, IN", "Franklin, IN", "Carmel, IN", "Fishers, IN"],
+    "the Twin Cities area": ["Minneapolis, MN", "St. Paul, MN", "St Paul, MN", "Bloomington, MN",
+                             "Eagan, MN", "Burnsville, MN", "Plymouth, MN", "Maple Grove, MN"],
 }
+METRO_AREAS["the Los Angeles area"].append("Anaheim, CA")
 METRO_OF = {c: area for area, cities in METRO_AREAS.items() for c in cities}
 
 
@@ -457,6 +463,34 @@ def tag_same_city(all_games):
                 g["same_city"] = {"place": label, "with": list(seen.values())}
 
 
+def tag_club_events(all_games):
+    """g["club_event"] = {"event", "place"} when an MN Select club tournament
+    (club_events.json) is in the game's city/metro area that weekend."""
+    try:
+        with open("club_events.json", encoding="utf-8") as f:
+            events = json.load(f)["events"]
+    except FileNotFoundError:
+        return
+    places = []
+    for e in events:
+        for loc in e["location"].split(" or "):
+            if re.search(r"twin cities|mn select", loc, re.IGNORECASE):
+                key = "the Twin Cities area"
+            else:
+                city = normalize_city(loc)
+                key = city and METRO_OF.get(city, city)
+            if key:
+                places.append((e, key))
+    for g in all_games:
+        place = g["date_iso"] and game_place(g)
+        if not place:
+            continue
+        for e, key in places:
+            if key == place[0] and e["start"] <= g["date_iso"] <= e["end"]:
+                g["club_event"] = {"event": e["event"], "place": place[1]}
+                break
+
+
 def main():
     all_games = []
     unresolved_dates = []
@@ -502,6 +536,7 @@ def main():
     all_games.sort(key=lambda g: (g["date_iso"] is None, g["date_iso"] or ""))
     tag_matchups(all_games, players)
     tag_same_city(all_games)
+    tag_club_events(all_games)
 
     with open("unified_schedule.json", "w", encoding="utf-8") as f:
         json.dump(all_games, f, indent=2)
