@@ -364,6 +364,99 @@ def tag_matchups(all_games, players):
         g["matchup_with"] = [dict(t) for t in {tuple(m.items()) for m in g["matchup_with"]}]
 
 
+# ---------------------------------------------------------------------------
+# SAME CITY, SAME DAY: players whose games (not against each other) are in
+# the same metro area on the same date - a chance to catch both in one trip.
+# Locations are written differently by each school ("Brooklyn, N.Y." /
+# "Brooklyn, NY"), so they're normalized to "City, ST" first.
+# ---------------------------------------------------------------------------
+SCHOOL_HOME_CITY = {  # for home games listed without a location
+    "Long Island University": "Brooklyn, NY",
+    "UW-Stevens Point": "Stevens Point, WI",
+    "Park University (Gilbert)": "Gilbert, AZ",
+    "Rockhurst University": "Kansas City, MO",
+    "Vassar College": "Poughkeepsie, NY",
+    "North Park University": "Chicago, IL",
+    "Mercy University": "Dobbs Ferry, NY",
+    "Central State University": "Wilberforce, OH",
+    "Olivet Nazarene University": "Bourbonnais, IL",
+    "Orange Coast College": "Costa Mesa, CA",
+}
+STATE_ABBR = {
+    "ariz": "AZ", "calif": "CA", "conn": "CT", "fla": "FL", "ga": "GA", "hawaii": "HI",
+    "ill": "IL", "ind": "IN", "iowa": "IA", "kan": "KS", "ky": "KY", "mass": "MA",
+    "mich": "MI", "minn": "MN", "mo": "MO", "neb": "NE", "nj": "NJ", "ny": "NY",
+    "ohio": "OH", "pa": "PA", "tenn": "TN", "wis": "WI", "wva": "WV", "dc": "DC",
+}
+# Cities close enough to count as one place (about an hour's drive or less).
+METRO_AREAS = {
+    "the Chicago area": ["Chicago, IL", "River Forest, IL", "Naperville, IL", "Lisle, IL",
+                         "Aurora, IL", "Elgin, IL", "Joliet, IL", "University Park, IL",
+                         "Whiting, IN", "Evanston, IL", "Romeoville, IL", "Lake Forest, IL"],
+    "the New York City area": ["Brooklyn, NY", "New York, NY", "Riverdale, NY", "Dobbs Ferry, NY",
+                               "New Rochelle, NY", "Sparkill, NY", "Newark, NJ", "Hoboken, NJ",
+                               "Hackensack, NJ", "Teaneck, NJ", "Florham Park, NJ", "Jersey City, NJ",
+                               "Purchase, NY", "Staten Island, NY"],
+    "the Los Angeles area": ["Costa Mesa, CA", "Fullerton, CA", "Long Beach, CA", "Torrance, CA",
+                             "Huntington Beach, CA", "Irvine, CA", "Orange, CA", "Santa Clarita, CA",
+                             "Moorpark, CA", "Riverside, CA", "Aliso Viejo, CA", "Los Angeles, CA",
+                             "Malibu, CA", "Northridge, CA", "Woodland Hills, CA", "Santa Monica, CA"],
+    "the Phoenix area": ["Gilbert, AZ", "Mesa, AZ", "Glendale, AZ", "Surprise, AZ", "Chandler, AZ",
+                         "Phoenix, AZ", "Tempe, AZ"],
+    "the San Diego area": ["San Diego, CA", "El Cajon, CA", "San Marcos, CA", "La Jolla, CA"],
+    "the Kansas City area": ["Kansas City, MO", "Parkville, MO", "Kansas City, KS", "Ottawa, KS"],
+    "the Milwaukee area": ["Milwaukee, WI", "Kenosha, WI", "Waukesha, WI"],
+}
+METRO_OF = {c: area for area, cities in METRO_AREAS.items() for c in cities}
+
+
+def normalize_city(loc):
+    """'Brooklyn, N.Y.' / 'Stanford, Calif. (Venue TBD)' -> 'Brooklyn, NY'."""
+    if not loc:
+        return None
+    loc = re.sub(r"\(.*?\)", "", loc).strip()
+    m = re.match(r"^([^,]+),\s*([A-Za-z. ]+)$", loc)
+    if not m:
+        return None
+    city, state = m.group(1).strip(), m.group(2).strip()
+    key = state.replace(".", "").replace(" ", "").lower()
+    state = STATE_ABBR.get(key, state.upper() if len(key) == 2 else None)
+    return f"{city}, {state}" if state else None
+
+
+def game_place(g):
+    """(place key, label) for a game, or None when its location is unknown."""
+    city = normalize_city(g.get("location"))
+    if not city and g.get("home_away") == "home":
+        city = SCHOOL_HOME_CITY.get(g["school"])
+    if not city:
+        return None
+    area = METRO_OF.get(city)
+    return (area or city, area or city.split(",")[0])
+
+
+def tag_same_city(all_games):
+    """Adds g["same_city"] = {"place": label, "with": [{player, school, opponent}]}
+    when another player has a game (not against this one) in the same city
+    or metro area that day."""
+    by_day = {}
+    for g in all_games:
+        place = g["date_iso"] and game_place(g)
+        if place:
+            by_day.setdefault((g["date_iso"], place[0]), []).append((g, place[1]))
+    for games in by_day.values():
+        for g, label in games:
+            others = [o for o, _ in games
+                      if o["player"] != g["player"]
+                      and not any(m["player"] == o["player"] for m in g.get("matchup_with", []))]
+            if others:
+                seen = {}
+                for o in others:
+                    seen.setdefault(o["player"], {"player": o["player"], "school": o["school"],
+                                                  "opponent": o.get("opponent")})
+                g["same_city"] = {"place": label, "with": list(seen.values())}
+
+
 def main():
     all_games = []
     unresolved_dates = []
@@ -408,6 +501,7 @@ def main():
     # Sort: games with a resolved date first (chronological), undated last
     all_games.sort(key=lambda g: (g["date_iso"] is None, g["date_iso"] or ""))
     tag_matchups(all_games, players)
+    tag_same_city(all_games)
 
     with open("unified_schedule.json", "w", encoding="utf-8") as f:
         json.dump(all_games, f, indent=2)

@@ -9,14 +9,13 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-08-mountolive@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270109T000000Z
-DTEND:20270109T020000Z
+DTSTART:20270108T230000Z
+DTEND:20270109T010000Z
 SUMMARY:Drew Demarais (Long Island University) vs Mount Olive
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
-LOCATION:Cornell at LIU · Wed.\, Dec. 2 · 7 p.m. · Brooklyn · Buy Ticke
- ts
+LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-13-stanford@mnselectboys

@@ -170,6 +170,9 @@
     text-decoration: none;
   }
   .matchup-tag:hover { text-decoration: underline; }
+  .same-city-tag { margin: 4px 0 2px; font-size: 11.5px; color: var(--text-dim); }
+  .same-city-tag a { color: var(--amber); font-weight: 600; text-decoration: none; }
+  .same-city-tag a:hover { text-decoration: underline; }
   .peek-tag {
     display: inline-block;
     margin: 4px 0 2px;
@@ -703,6 +706,7 @@ function renderNextUp() {
           <div class="next-up-matchup"><span class="side-tag">${sideTag}</span>${escapeHtml(g.opponent || "TBD")}${timeText}</div>
           ${matchupHtml(g)}
           ${peekHtml(g)}
+        ${sameCityHtml(g)}
         </div>
         ${watch ? `<div class="next-up-watch">${watch}</div>` : ""}
       </div>
@@ -757,6 +761,16 @@ document.addEventListener("click", (e) => {
 
 function playerLink(player, school) {
   return `?player=${encodeURIComponent(`${player} - ${school}`).replace(/%20/g, "+")}&range=all`;
+}
+
+function sameCityHtml(g) {
+  // Other players in the same city/metro that day (not playing each other):
+  // a chance to catch two of them in one trip.
+  const sc = g.same_city;
+  if (!sc) return "";
+  const names = sc.with.map(w =>
+    `<a href="${escapeAttr(playerLink(w.player, w.school))}" data-track="same-city">${escapeHtml(w.player)}</a>`);
+  return `<div class="same-city-tag">\u{1F4CD} Also in ${escapeHtml(sc.place)} that day: ${names.join(", ")}</div>`;
 }
 
 function matchupHtml(g) {
@@ -1013,6 +1027,7 @@ function renderRow(g, idx) {
         ${whereText ? `<div class="where-line">${escapeHtml(whereText)}</div>` : ""}
         ${matchupHtml(g)}
         ${peekHtml(g)}
+        ${sameCityHtml(g)}
         ${calendarLink}
       </div>
       <div class="result-col">${resultHtml}</div>

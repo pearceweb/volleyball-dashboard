@@ -23,12 +23,12 @@
     "school": "Long Island University",
     "date_iso": "2027-01-08",
     "date_display": "Jan 8",
-    "time": "7 p.m.",
+    "time": "6 p.m.",
     "tz": "America/New_York",
-    "start_utc": "2027-01-09T00:00:00Z",
+    "start_utc": "2027-01-08T23:00:00Z",
     "home_away": "home",
     "opponent": "Mount Olive",
-    "location": "Cornell at LIU \u00b7 Wed., Dec. 2 \u00b7 7 p.m. \u00b7 Brooklyn \u00b7 Buy Tickets",
+    "location": "Brooklyn, N.Y.",
     "result": null,
     "sets": null,
     "status": null,
@@ -889,7 +889,17 @@
     "streaming_label": null,
     "streaming_url": null,
     "platform": "sidearm",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the New York City area",
+      "with": [
+        {
+          "player": "Treysen Cornillez",
+          "school": "Mercy University",
+          "opponent": "Manhattan University"
+        }
+      ]
+    }
   },
   {
     "player": "Ryan Michalak",
@@ -948,7 +958,17 @@
     "platform": "manual",
     "partial": true,
     "source": "Manhattan's schedule",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the New York City area",
+      "with": [
+        {
+          "player": "Drew Demarais",
+          "school": "Long Island University",
+          "opponent": "Monroe"
+        }
+      ]
+    }
   },
   {
     "player": "Drew Demarais",
@@ -1662,7 +1682,17 @@
     "streaming_label": null,
     "streaming_url": null,
     "platform": "sidearm",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the New York City area",
+      "with": [
+        {
+          "player": "Treysen Cornillez",
+          "school": "Mercy University",
+          "opponent": "Daemen University"
+        }
+      ]
+    }
   },
   {
     "player": "Colin Nathan",
@@ -1761,7 +1791,17 @@
     "platform": "manual",
     "partial": true,
     "source": "Daemen's schedule",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the New York City area",
+      "with": [
+        {
+          "player": "Drew Demarais",
+          "school": "Long Island University",
+          "opponent": "Monroe"
+        }
+      ]
+    }
   },
   {
     "player": "Henry Hudson",
@@ -3454,7 +3494,17 @@
     "platform": "manual",
     "partial": true,
     "source": "La Sierra's schedule",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the Los Angeles area",
+      "with": [
+        {
+          "player": "Connor Voss",
+          "school": "Orange Coast College",
+          "opponent": "Santiago Canyon"
+        }
+      ]
+    }
   },
   {
     "player": "Connor Voss",
@@ -3473,7 +3523,17 @@
     "streaming_label": null,
     "streaming_url": null,
     "platform": "manual",
-    "matchup_with": []
+    "matchup_with": [],
+    "same_city": {
+      "place": "the Los Angeles area",
+      "with": [
+        {
+          "player": "Henry Hudson",
+          "school": "Park University (Gilbert)",
+          "opponent": "La Sierra University"
+        }
+      ]
+    }
   },
   {
     "player": "Henry Hudson",

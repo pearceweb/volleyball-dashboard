@@ -55,7 +55,8 @@ Commits go straight to `main` (no pull-request workflow).
   skipped), venue names next to opponents, and page-footer text after the last
   game (parsing stops at "Score By Period"/"Related Headlines"), rankings
   on their own line ("vs" / "#14" / opponent — Park Gilbert, LIU), and gym
-  names right after the city line ("Richmond, Ind." / "Lingle Court"). After
+  names right after the city line ("Richmond, Ind." / "Lingle Court"), and
+  banners above the schedule (a block only starts at its date line). After
   any parser change, diff the output for every school before committing.
 - **Debugging a school's page** when its site is unreachable from where
   you are: run the manual "Debug a schedule page" workflow (GitHub's
@@ -88,6 +89,13 @@ Commits go straight to `main` (no pull-request workflow).
   `players.json` when the file exists. No file = no photo, page as before.
 - **MN Select matchups**: games where the opponent is another player's school
   are tagged (`matchup_with`) and shown on the page.
+- **Same city, same day**: games of different players (not against each
+  other) in the same city or metro area on the same date are tagged
+  (`same_city`) — "📍 Also in the Chicago area that day: …". Locations are
+  normalized to "City, ST"; nearby cities are grouped in `METRO_AREAS` and
+  home games without a location use `SCHOOL_HOME_CITY` (both in
+  `build_unified_schedule.py`). Add a city to a metro area when a new
+  suburb shows up.
 
 ## Adding a player / school
 
