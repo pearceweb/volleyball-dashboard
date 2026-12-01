@@ -63,7 +63,7 @@ SUMMARY:Drew Demarais (Long Island University) @ Stanford
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
-LOCATION:Stanford\, Calif. (Venue TBD)
+LOCATION:Stanford\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-01-14-manhattanuniversity@mnselectboys
@@ -400,6 +400,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-01-29-monroe@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T230000Z
+DTEND:20270130T010000Z
+SUMMARY:Drew Demarais (Long Island University) @ Monroe
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:New Rochelle\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-01-29-nazarethuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270129T230000Z
@@ -555,17 +566,6 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
 LOCATION:Dobbs Ferry\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-02-04-monroe@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270204T230000Z
-DTEND:20270205T010000Z
-SUMMARY:Drew Demarais (Long Island University) @ Monroe
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:New Rochelle\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-04-concordiauniversitychicago@mnselectboys
@@ -849,6 +849,18 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-02-13-mercy@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270213T210000Z
+DTEND:20270213T230000Z
+SUMMARY:Drew Demarais (Long Island University) @ Mercy
+DESCRIPTION:Drew Demarais - Long Island University\nMN Select matchup vs Tr
+ eysen Cornillez (Mercy University)\nFull schedule: https://mnselectboys.tu
+ ckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+University&rang
+ e=all
+LOCATION:Dobbs Ferry\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-02-13-drewuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270213T220000Z
@@ -858,18 +870,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Poughkeepsie\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-02-13-mercy@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270213T230000Z
-DTEND:20270214T010000Z
-SUMMARY:Drew Demarais (Long Island University) @ Mercy
-DESCRIPTION:Drew Demarais - Long Island University\nMN Select matchup vs Tr
- eysen Cornillez (Mercy University)\nFull schedule: https://mnselectboys.tu
- ckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+University&rang
- e=all
-LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-02-13-longislanduniversity@mnselectboys
@@ -940,6 +940,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
 LOCATION:Dobbs Ferry\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-02-18-sacredheart@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T000000Z
+DTEND:20270219T020000Z
+SUMMARY:Drew Demarais (Long Island University) @ Sacred Heart
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Fairfield\, Conn.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-02-18-judsonil@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T010000Z
@@ -961,17 +972,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Kansas City\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-02-19-sacredheart@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270219T230000Z
-DTEND:20270220T010000Z
-SUMMARY:Drew Demarais (Long Island University) @ Sacred Heart
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Fairfield\, Conn.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-02-19-purchasecollege@mnselectboys
@@ -1055,8 +1055,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-20-monroe@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270220T230000Z
-DTEND:20270221T010000Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
 SUMMARY:Drew Demarais (Long Island University) vs Monroe
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -1169,8 +1169,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-26-georgemason@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270226T230000Z
-DTEND:20270227T010000Z
+DTSTART:20270226T220000Z
+DTEND:20270227T000000Z
 SUMMARY:Drew Demarais (Long Island University) vs George Mason
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -1246,17 +1246,6 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
-UID:drew-demarais-2027-03-03-hawaii@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270303T230000Z
-DTEND:20270304T010000Z
-SUMMARY:Drew Demarais (Long Island University) @ Hawaii
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Honolulu\, Hawaii
-END:VEVENT
-BEGIN:VEVENT
 UID:colson-pearce-2027-03-03-northcentralcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270304T010000Z
@@ -1290,6 +1279,17 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
 LOCATION:Gilbert\, AZ
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-03-04-hawaii@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T040000Z
+DTEND:20270305T060000Z
+SUMMARY:Drew Demarais (Long Island University) @ Hawaii
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Honolulu\, Hawaii
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-03-05-universityofjamestown@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270305
@@ -1299,17 +1299,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Kansas City\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-03-05-hawaii@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270305T230000Z
-DTEND:20270306T010000Z
-SUMMARY:Drew Demarais (Long Island University) @ Hawaii
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Honolulu\, Hawaii
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-05-russellsagecollege@mnselectboys
@@ -1344,6 +1333,17 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
 LOCATION:San Diego\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:drew-demarais-2027-03-05-hawaii@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270306T040000Z
+DTEND:20270306T060000Z
+SUMMARY:Drew Demarais (Long Island University) @ Hawaii
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Honolulu\, Hawaii
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-06-universityofjamestown@mnselectboys
@@ -1615,8 +1615,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-03-20-dyouville@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270320T160000Z
-DTEND:20270320T180000Z
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
 SUMMARY:Drew Demarais (Long Island University) @ D'Youville
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -1929,6 +1929,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
 LOCATION:Joliet\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-04-02-merrimack@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Drew Demarais (Long Island University) @ Merrimack
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:North Andover\, Mass.
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-04-02-quincy@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270402
@@ -1938,17 +1949,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Quincy\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-04-02-merrimack@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270402T220000Z
-DTEND:20270403T000000Z
-SUMMARY:Drew Demarais (Long Island University) @ Merrimack
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:North Andover\, Mass. (Venue TBD)
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-04-02-themastersuniversity@mnselectboys
@@ -1973,6 +1973,17 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
 LOCATION:Irvine\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-04-03-merrimack@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Drew Demarais (Long Island University) @ Merrimack
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:North Andover\, Mass. (Venue TBD)
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-04-03-quincy@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270403
@@ -1982,17 +1993,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Quincy\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-04-03-merrimack@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270403T170000Z
-DTEND:20270403T190000Z
-SUMMARY:Drew Demarais (Long Island University) @ Merrimack
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:North Andover\, Mass. (Venue TBD)
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-03-newyorkuniversity@mnselectboys
@@ -2204,6 +2204,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-04-17-fdu@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270417T170000Z
+DTEND:20270417T190000Z
+SUMMARY:Drew Demarais (Long Island University) @ FDU
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Hackensack\, N.J.
+END:VEVENT
+BEGIN:VEVENT
 UID:kaleb-mhiripiri-2027-04-17-benedictcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270417T170000Z
@@ -2215,21 +2226,10 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Wilberforce\, OH
 END:VEVENT
 BEGIN:VEVENT
-UID:drew-demarais-2027-04-17-fdu@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270417T220000Z
-DTEND:20270418T000000Z
-SUMMARY:Drew Demarais (Long Island University) @ FDU
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Hackensack\, N.J.
-END:VEVENT
-BEGIN:VEVENT
 UID:drew-demarais-2027-04-23-marylandeasternshore@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270423T220000Z
-DTEND:20270424T000000Z
+DTSTART:20270423T210000Z
+DTEND:20270423T230000Z
 SUMMARY:Drew Demarais (Long Island University) vs Maryland Eastern Shore
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+

@@ -11,7 +11,7 @@
         "tv": null,
         "home_away": "home",
         "opponent": "Mount Olive",
-        "location": "Brooklyn, N.Y. | Brooklyn Athletic Center",
+        "location": "Brooklyn, N.Y.",
         "result": null,
         "sets": null,
         "status": null
@@ -19,11 +19,11 @@
       {
         "date": "Jan 13",
         "time": "9 p.m.",
-        "tz": "ET",
+        "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Stanford",
-        "location": "Stanford, Calif. (Venue TBD)",
+        "location": "Stanford, Calif.",
         "result": null,
         "sets": null,
         "status": null
@@ -31,7 +31,7 @@
       {
         "date": "Jan 15",
         "time": "9 p.m.",
-        "tz": "ET",
+        "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Menlo",
@@ -43,7 +43,7 @@
       {
         "date": "Jan 16",
         "time": "4 p.m.",
-        "tz": "ET",
+        "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Menlo",
@@ -77,7 +77,7 @@
         "status": null
       },
       {
-        "date": "Feb 4",
+        "date": "Jan 29",
         "time": "6 p.m.",
         "tz": null,
         "tv": null,
@@ -114,7 +114,7 @@
       },
       {
         "date": "Feb 13",
-        "time": "6 p.m.",
+        "time": "4 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "away",
@@ -125,8 +125,8 @@
         "status": null
       },
       {
-        "date": "Feb 19",
-        "time": "6 p.m.",
+        "date": "Feb 18",
+        "time": "7 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "away",
@@ -138,7 +138,7 @@
       },
       {
         "date": "Feb 20",
-        "time": "6 p.m.",
+        "time": "7 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "home",
@@ -162,7 +162,7 @@
       },
       {
         "date": "Feb 26",
-        "time": "6 p.m.",
+        "time": "5 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "home",
@@ -173,9 +173,9 @@
         "status": null
       },
       {
-        "date": "Mar 3",
-        "time": "6 p.m.",
-        "tz": "ET",
+        "date": "Mar 4",
+        "time": "11 p.m.",
+        "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Hawaii",
@@ -186,8 +186,8 @@
       },
       {
         "date": "Mar 5",
-        "time": "6 p.m.",
-        "tz": "ET",
+        "time": "11 p.m.",
+        "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Hawaii",
@@ -234,7 +234,7 @@
       },
       {
         "date": "Mar 20",
-        "time": "12:00 PM",
+        "time": "1 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "away",
@@ -282,19 +282,19 @@
       },
       {
         "date": "Apr 2",
-        "time": "6 p.m.",
+        "time": null,
         "tz": null,
         "tv": null,
         "home_away": "away",
         "opponent": "Merrimack",
-        "location": "North Andover, Mass. (Venue TBD)",
+        "location": "North Andover, Mass.",
         "result": null,
         "sets": null,
         "status": null
       },
       {
         "date": "Apr 3",
-        "time": "1 p.m.",
+        "time": null,
         "tz": null,
         "tv": null,
         "home_away": "away",
@@ -318,7 +318,7 @@
       },
       {
         "date": "Apr 17",
-        "time": "6 p.m.",
+        "time": "1 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "away",
@@ -330,7 +330,7 @@
       },
       {
         "date": "Apr 23",
-        "time": "6 p.m.",
+        "time": "5 p.m.",
         "tz": null,
         "tv": null,
         "home_away": "home",
@@ -367,7 +367,7 @@
         "tv": null,
         "home_away": "neutral",
         "opponent": "The University of Olivet",
-        "location": "Name, Image, Likeness",
+        "location": "Stevens Point, Wis.",
         "result": "W",
         "sets": "3-0",
         "status": null
