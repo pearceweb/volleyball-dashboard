@@ -59,6 +59,16 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
 LOCATION:Stevens Point\, WI
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-03-04-maranathabaptistuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Maranatha Baptist University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
+ ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
+LOCATION:Stevens Point\, WI
+END:VEVENT
+BEGIN:VEVENT
 UID:ben-devos-2027-03-13-milwaukeeschoolofengineering@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270313T203000Z

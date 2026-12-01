@@ -77,5 +77,6 @@
   {"school": "Mercy University", "date": "2027-04-17", "home_away": "away", "opponent": "St. Thomas Aquinas", "location": "Sparkill, NY", "until_schedule_posted": true},
   {"school": "Mercy University", "date": "2027-04-24", "time": "12:00 PM", "home_away": "home", "opponent": "AIC", "location": "Dobbs Ferry, NY", "until_schedule_posted": true},
   {"school": "Mercy University", "date": "2027-04-30", "home_away": "neutral", "opponent": "ECC Semifinals", "until_schedule_posted": true},
-  {"school": "Mercy University", "date": "2027-05-01", "home_away": "neutral", "opponent": "ECC Final", "until_schedule_posted": true}
+  {"school": "Mercy University", "date": "2027-05-01", "home_away": "neutral", "opponent": "ECC Final", "until_schedule_posted": true},
+  {"school": "UW-Stevens Point", "date": "2027-03-04", "time": "7:00 PM", "home_away": "home", "opponent": "Maranatha Baptist University", "location": "Stevens Point, WI", "partial": true, "source": "Maranatha Baptist's schedule", "until_schedule_posted": true}
 ]

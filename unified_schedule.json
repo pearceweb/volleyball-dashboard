@@ -2348,6 +2348,27 @@
     "matchup_with": []
   },
   {
+    "player": "Ben DeVos",
+    "school": "UW-Stevens Point",
+    "date_iso": "2027-03-04",
+    "date_display": "Mar 4",
+    "time": "7:00 PM",
+    "tz": "America/Chicago",
+    "start_utc": "2027-03-05T01:00:00Z",
+    "home_away": "home",
+    "opponent": "Maranatha Baptist University",
+    "location": "Stevens Point, WI",
+    "result": null,
+    "sets": null,
+    "status": null,
+    "streaming_label": null,
+    "streaming_url": null,
+    "platform": "manual",
+    "partial": true,
+    "source": "Maranatha Baptist's schedule",
+    "matchup_with": []
+  },
+  {
     "player": "Drew Demarais",
     "school": "Long Island University",
     "date_iso": "2027-03-05",
