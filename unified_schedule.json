@@ -408,6 +408,25 @@
     "matchup_with": []
   },
   {
+    "player": "Ethan Jordheim",
+    "school": "Olivet Nazarene University",
+    "date_iso": "2027-01-22",
+    "date_display": "January 22",
+    "time": "7:00 PM",
+    "tz": "America/Chicago",
+    "start_utc": "2027-01-23T01:00:00Z",
+    "home_away": "away",
+    "opponent": "UHSP",
+    "location": "St. Louis, Mo.",
+    "result": null,
+    "sets": null,
+    "status": null,
+    "streaming_label": null,
+    "streaming_url": null,
+    "platform": "presto",
+    "matchup_with": []
+  },
+  {
     "player": "Kaleb Mhiripiri",
     "school": "Central State University",
     "date_iso": "2027-01-22",

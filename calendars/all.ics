@@ -266,6 +266,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nWatc
  versity&range=all
 END:VEVENT
 BEGIN:VEVENT
+UID:ethan-jordheim-2027-01-22-uhsp@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+SUMMARY:Ethan Jordheim (Olivet Nazarene University) @ UHSP
+DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
+ ps://mnselectboys.tuckerpearcecreative.com/?player=Ethan+Jordheim+-+Olivet
+ +Nazarene+University&range=all
+LOCATION:St. Louis\, Mo.
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-01-23-kentuckystateuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270123

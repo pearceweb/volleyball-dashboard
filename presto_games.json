@@ -45,6 +45,16 @@
         "video_url": "/links/ncdanr"
       },
       {
+        "date": "January 22",
+        "home_away": "away",
+        "opponent": "UHSP",
+        "location": "St. Louis, Mo.",
+        "result": null,
+        "sets": null,
+        "status": "7:00 PM CST",
+        "video_url": null
+      },
+      {
         "date": "January 23",
         "home_away": "home",
         "opponent": "Central Christian @ Tournament",
