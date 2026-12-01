@@ -53,7 +53,7 @@ from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 from build_calendars import player_slug, write_calendars
-from datetime import datetime
+from datetime import date, datetime
 
 SIDEARM_YEAR_RE = re.compile(r"/schedule/(\d{4})/?$")
 PRESTO_YEAR_RE = re.compile(r"/(\d{4})-(\d{2})/schedule/?$")
@@ -184,6 +184,13 @@ def start_utc(date_iso, time_text, tz):
 
 def normalize_sidearm(entry):
     year = resolve_year(entry["url"], "sidearm")
+    if year is None:
+        # No year in the URL (Mercy's base schedule page): it shows the
+        # current season, whose spring falls in this calendar year until
+        # July, then next year's. Without this, Mercy's games would have no
+        # dates and could never replace the hand-added schedule.
+        today = date.today()
+        year = today.year + (1 if today.month >= 7 else 0)
     out = []
     for g in entry.get("games", []):
         date_iso = parse_iso_date(g.get("date"), year)
