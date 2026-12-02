@@ -20,8 +20,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-13-stanford@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270114T020000Z
-DTEND:20270114T040000Z
+DTSTART:20270113T230000Z
+DTEND:20270114T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Stanford
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -31,8 +31,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-15-menlo@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270116T020000Z
-DTEND:20270116T040000Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Menlo
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -64,8 +64,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-24-njit@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270124T230000Z
-DTEND:20270125T010000Z
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
 SUMMARY:Drew Demarais (Long Island University) vs NJIT
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -165,8 +165,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-03-04-hawaii@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270305T040000Z
-DTEND:20270305T060000Z
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Hawaii
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -176,8 +176,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-03-05-hawaii@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270306T040000Z
-DTEND:20270306T060000Z
+DTSTART:20270305T230000Z
+DTEND:20270306T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Hawaii
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -264,8 +264,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-04-02-merrimack@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTART:20270402T230000Z
+DTEND:20270403T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Merrimack
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
@@ -275,8 +275,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-04-03-merrimack@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTART:20270403T170000Z
+DTEND:20270403T190000Z
 SUMMARY:Drew Demarais (Long Island University) @ Merrimack
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+

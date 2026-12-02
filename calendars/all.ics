@@ -43,6 +43,17 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Charleston\, WV
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-01-13-stanford@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T230000Z
+DTEND:20270114T010000Z
+SUMMARY:Drew Demarais (Long Island University) @ Stanford
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Stanford\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:kaleb-mhiripiri-2027-01-13-northernkentuckyuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270113T230000Z
@@ -53,17 +64,6 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
 LOCATION:Highland Heights\, KY
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-01-13-stanford@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270114T020000Z
-DTEND:20270114T040000Z
-SUMMARY:Drew Demarais (Long Island University) @ Stanford
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Stanford\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-01-14-manhattanuniversity@mnselectboys
@@ -88,6 +88,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:River Forest\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-01-14-edgewooduniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T010000Z
+DTEND:20270115T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Edgewood University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Madison\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-15-hastings@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270115T220000Z
@@ -99,6 +110,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nFull
 LOCATION:Sioux City\, Iowa
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-01-15-menlo@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
+SUMMARY:Drew Demarais (Long Island University) @ Menlo
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Atherton\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-15-morningside@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270116T010000Z
@@ -108,17 +130,6 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nFull
   schedule: https://mnselectboys.tuckerpearcecreative.com/?player=Ethan+Jor
  dheim+-+Olivet+Nazarene+University&range=all
 LOCATION:Sioux City\, Iowa
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-01-15-menlo@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270116T020000Z
-DTEND:20270116T040000Z
-SUMMARY:Drew Demarais (Long Island University) @ Menlo
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Atherton\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-01-16-newjerseyinstituteoftechnology@mnselectboys
@@ -263,7 +274,7 @@ SUMMARY:Ben DeVos (UW-Stevens Point) vs Augustana College (IL)
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
-LOCATION:Fond du Lac\, WI
+LOCATION:Fond du Lac\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-22-uhsp@mnselectboys
@@ -288,6 +299,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-01-23-wabashcollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Wabash College
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Fond du Lac\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-01-23-huntercollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270123T180000Z
@@ -308,6 +330,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nWatc
  h: https://www.onutigers.com/links/ncdanr\nFull schedule: https://mnselect
  boys.tuckerpearcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+Uni
  versity&range=all
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-23-westminstercollegemo@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T210000Z
+DTEND:20270123T230000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Westminster College (MO)
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Fond du Lac\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-23-missouribaptist@mnselectboys
@@ -332,6 +365,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:drew-demarais-2027-01-24-njit@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+SUMMARY:Drew Demarais (Long Island University) vs NJIT
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Brooklyn\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:treysen-cornillez-2027-01-24-dyouville@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270124T180000Z
@@ -341,17 +385,6 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
 LOCATION:Buffalo\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-01-24-njit@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270124T230000Z
-DTEND:20270125T010000Z
-SUMMARY:Drew Demarais (Long Island University) vs NJIT
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-26-clarkeia@mnselectboys
@@ -422,6 +455,39 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-01-29-benedictineuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T160000Z
+DTEND:20270129T180000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Benedictine University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-29-edgewooduniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T203000Z
+DTEND:20270129T223000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Edgewood University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-29-judsonuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T223000Z
+DTEND:20270130T003000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Judson University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:drew-demarais-2027-01-29-monroe@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270129T230000Z
@@ -476,6 +542,17 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
 LOCATION:Costa Mesa\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-30-calvininvitational@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Calvin Invitational
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Plymouth\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-01-30-adriancollege@mnselectboys
@@ -636,6 +713,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-02-05-cornerstoneuniversitymich@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270205T210000Z
+DTEND:20270205T230000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Cornerstone University (Mich.)
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Grand Rapids\, Mich.
+END:VEVENT
+BEGIN:VEVENT
 UID:drew-demarais-2027-02-05-sacredheart@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270205T230000Z
@@ -645,6 +733,17 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
 LOCATION:Brooklyn\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-02-05-wisconsinlutherancollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270205T230000Z
+DTEND:20270206T010000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Wisconsin Lutheran College
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Grand Rapids\, Mich.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-02-05-benedictinemesaaz@mnselectboys
@@ -714,7 +813,18 @@ SUMMARY:Ben DeVos (UW-Stevens Point) vs Adrian College
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
-LOCATION:Grand Rapids\, MI
+LOCATION:Grand Rapids\, Mich.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-02-06-calvinuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270206T230000Z
+DTEND:20270207T010000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Calvin University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Grand Rapids\, Mich.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-02-06-springfieldcollege@mnselectboys
@@ -726,16 +836,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Springfield\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ben-devos-2027-02-06-calvinuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270206T230000Z
-DTEND:20270207T010000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) @ Calvin University
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
- ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
-LOCATION:Grand Rapids\, MI
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-09-concordiauniversitywi@mnselectboys
@@ -783,6 +883,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
 LOCATION:New Rochelle\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-02-11-marianuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270212T010000Z
+DTEND:20270212T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Marian University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-02-11-edgewooduniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270212T010000Z
@@ -792,16 +903,6 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Chicago\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:ben-devos-2027-02-11-marianuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270212T010000Z
-DTEND:20270212T030000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) @ Marian University
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
- ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
-LOCATION:Fond du Lac\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-12-lindenwood@mnselectboys
@@ -880,6 +981,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-02-13-lorascollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Loras College
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Dubuque\, Iowa
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-13-mercy@mnselectboys
@@ -1052,6 +1164,18 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
 LOCATION:Redding\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-02-20-calumetcollegeofstjosephind@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270220T193000Z
+DTEND:20270220T213000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Calumet College of St. Joseph (Ind.
+ )
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:La Crosse\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-02-20-lorascollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270220T200000Z
@@ -1084,6 +1208,17 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Redding\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-02-20-viterbouniversitywis@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270220T220000Z
+DTEND:20270221T000000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Viterbo University (Wis.)
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:La Crosse\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-20-monroe@mnselectboys
@@ -1178,6 +1313,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nMN Select matchup vs Drew
 LOCATION:Brooklyn\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-02-25-rockforduniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Rockford University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-02-25-benedictineuniversitymesa@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270226T010000Z
@@ -1188,16 +1334,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Mesa\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:ben-devos-2027-02-25-rockforduniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270226T010000Z
-DTEND:20270226T030000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) vs Rockford University
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
- ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
-LOCATION:Stevens Point\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-26-georgemason@mnselectboys
@@ -1279,6 +1415,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-03-03-lorascollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Loras College
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-03-03-northcentralcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270304T010000Z
@@ -1312,25 +1459,26 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
 LOCATION:Gilbert\, AZ
 END:VEVENT
 BEGIN:VEVENT
-UID:ben-devos-2027-03-04-maranathabaptistuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270305T010000Z
-DTEND:20270305T030000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) vs Maranatha Baptist University
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
- ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
-LOCATION:Stevens Point\, WI
-END:VEVENT
-BEGIN:VEVENT
 UID:drew-demarais-2027-03-04-hawaii@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270305T040000Z
-DTEND:20270305T060000Z
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
 SUMMARY:Drew Demarais (Long Island University) @ Hawaii
 DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
 LOCATION:Honolulu\, Hawaii
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-03-04-maranathabaptistuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Maranatha Baptist  University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-05-universityofjamestown@mnselectboys
@@ -1342,6 +1490,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Kansas City\, MO
+END:VEVENT
+BEGIN:VEVENT
+UID:drew-demarais-2027-03-05-hawaii@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T230000Z
+DTEND:20270306T010000Z
+SUMMARY:Drew Demarais (Long Island University) @ Hawaii
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:Honolulu\, Hawaii
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-05-russellsagecollege@mnselectboys
@@ -1376,17 +1535,6 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
 LOCATION:San Diego\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:drew-demarais-2027-03-05-hawaii@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270306T040000Z
-DTEND:20270306T060000Z
-SUMMARY:Drew Demarais (Long Island University) @ Hawaii
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:Honolulu\, Hawaii
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-06-universityofjamestown@mnselectboys
@@ -1585,7 +1733,7 @@ SUMMARY:Ben DeVos (UW-Stevens Point) vs Milwaukee School of Engineering
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
-LOCATION:Lisle\, IL
+LOCATION:Lisle\, Ill.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-03-13-lorascollege@mnselectboys
@@ -1597,6 +1745,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Dubuque\, IA
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-03-13-benedictineuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270313T233000Z
+DTEND:20270314T013000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Benedictine University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Lisle\, Ill.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-03-17-illinoiswesleyanuniversity@mnselectboys
@@ -1667,6 +1826,17 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Buffalo\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-03-19-purduefortwayne@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270319T220000Z
+DTEND:20270320T000000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Purdue Fort Wayne
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Fort Wayne\, Ind.
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-03-19-hopeinternationaluniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T010000Z
@@ -1723,6 +1893,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nNeutral site\nFull schedule: htt
 LOCATION:Erie\, PA
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-03-20-mountstjosephuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270320T180000Z
+DTEND:20270320T200000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Mount St. Joseph University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Franklin\, Ind.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-20-viterbo@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T183000Z
@@ -1757,6 +1938,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Naperville\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:ben-devos-2027-03-20-franklincollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270320T200000Z
+DTEND:20270320T220000Z
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Franklin College
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Franklin\, Ind.
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-03-20-themastersuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T200000Z
@@ -1766,17 +1958,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Santa Clarita\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:ben-devos-2027-03-20-franklincollege@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270320T200000Z
-DTEND:20270320T220000Z
-SUMMARY:Ben DeVos (UW-Stevens Point) vs Franklin College
-DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
- s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
- oint&range=all
-LOCATION:Franklin\, IN
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-03-20-hobartcollege@mnselectboys
@@ -2016,15 +2197,15 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
 LOCATION:Joliet\, Ill.
 END:VEVENT
 BEGIN:VEVENT
-UID:drew-demarais-2027-04-02-merrimack@mnselectboys
+UID:ben-devos-2027-04-02-greenvilleuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
-SUMMARY:Drew Demarais (Long Island University) @ Merrimack
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:North Andover\, Mass.
+SUMMARY:Ben DeVos (UW-Stevens Point) vs Greenville University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Stevens Point\, Wis.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-02-quincy@mnselectboys
@@ -2036,6 +2217,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Quincy\, IL
+END:VEVENT
+BEGIN:VEVENT
+UID:drew-demarais-2027-04-02-merrimack@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270402T230000Z
+DTEND:20270403T010000Z
+SUMMARY:Drew Demarais (Long Island University) @ Merrimack
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:North Andover\, Mass.
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-04-02-themastersuniversity@mnselectboys
@@ -2060,17 +2252,6 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
 LOCATION:Irvine\, CA
 END:VEVENT
 BEGIN:VEVENT
-UID:drew-demarais-2027-04-03-merrimack@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:Drew Demarais (Long Island University) @ Merrimack
-DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
- mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
- University&range=all
-LOCATION:North Andover\, Mass. (Venue TBD)
-END:VEVENT
-BEGIN:VEVENT
 UID:ryan-michalak-2027-04-03-quincy@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270403
@@ -2091,6 +2272,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
 LOCATION:Springfield\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:drew-demarais-2027-04-03-merrimack@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T170000Z
+DTEND:20270403T190000Z
+SUMMARY:Drew Demarais (Long Island University) @ Merrimack
+DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
+ mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
+ University&range=all
+LOCATION:North Andover\, Mass. (Venue TBD)
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-03-newyorkuniversity@mnselectboys
