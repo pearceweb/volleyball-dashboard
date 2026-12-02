@@ -36,16 +36,6 @@
       },
       {
         "date": "January 22",
-        "home_away": "home",
-        "opponent": "USHP @ Tournament",
-        "location": "",
-        "result": null,
-        "sets": null,
-        "status": "7:00 PM CST",
-        "video_url": "/links/ncdanr"
-      },
-      {
-        "date": "January 22",
         "home_away": "away",
         "opponent": "UHSP",
         "location": "St. Louis, Mo.",
@@ -205,6 +195,26 @@
         "video_url": "/links/ncdanr"
       },
       {
+        "date": "March 6",
+        "home_away": "home",
+        "opponent": "Saint Xavier (IL)",
+        "location": "McHie Arena | Bourbonnais, Ill.",
+        "result": null,
+        "sets": null,
+        "status": "11:00 AM CST",
+        "video_url": "/links/ncdanr"
+      },
+      {
+        "date": "March 6",
+        "home_away": "home",
+        "opponent": "St. Thomas (FL)",
+        "location": "McHie Arena | Bourbonnais, Ill.",
+        "result": null,
+        "sets": null,
+        "status": "4:00 PM CST",
+        "video_url": null
+      },
+      {
         "date": "March 8",
         "home_away": "away",
         "opponent": "La Sierra",
@@ -251,7 +261,7 @@
         "location": "R.W. Beggs Sr. Gymnasium | La Crosse, Wis.",
         "result": null,
         "sets": null,
-        "status": "7:00 PM CDT",
+        "status": "1:30 PM CDT",
         "video_url": "/links/ncdanr"
       },
       {
@@ -268,16 +278,6 @@
         "date": "March 25",
         "home_away": "home",
         "opponent": "Calumet (IN)",
-        "location": "McHie Arena | Bourbonnais, Ill.",
-        "result": null,
-        "sets": null,
-        "status": "7:00 PM CDT",
-        "video_url": "/links/ncdanr"
-      },
-      {
-        "date": "March 30",
-        "home_away": "home",
-        "opponent": "Saint Xavier (IL)",
         "location": "McHie Arena | Bourbonnais, Ill.",
         "result": null,
         "sets": null,
