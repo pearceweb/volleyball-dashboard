@@ -144,6 +144,17 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Newark\, NJ
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-01-16-dyouvilleuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Treysen Cornillez (Mercy University) vs D'Youville University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Dobbs Ferry\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-16-dordtia@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270116T170000Z
@@ -152,17 +163,6 @@ SUMMARY:Ethan Jordheim (Olivet Nazarene University) @ Dordt (IA)
 DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
  ps://mnselectboys.tuckerpearcecreative.com/?player=Ethan+Jordheim+-+Olivet
  +Nazarene+University&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-01-16-dyouville@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270116T170000Z
-DTEND:20270116T190000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs D'Youville
-DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
- ersity&range=all
-LOCATION:Dobbs Ferry\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-16-menlo@mnselectboys
@@ -376,15 +376,15 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-01-24-dyouville@mnselectboys
+UID:treysen-cornillez-2027-01-24-dyouvilleuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270124T180000Z
 DTEND:20270124T200000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ D'Youville
+SUMMARY:Treysen Cornillez (Mercy University) @ D'Youville University
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Buffalo\, NY
+LOCATION:Buffalo\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-26-clarkeia@mnselectboys
@@ -418,7 +418,7 @@ SUMMARY:Treysen Cornillez (Mercy University) @ FDU
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Hackensack\, NJ
+LOCATION:Teaneck\, N.J.
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-01-27-moorpark@mnselectboys
@@ -510,15 +510,15 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-01-29-merrimack@mnselectboys
+UID:treysen-cornillez-2027-01-29-merrimackcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ Merrimack
+SUMMARY:Treysen Cornillez (Mercy University) @ Merrimack College
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:North Andover\, MA
+LOCATION:North Andover\, Mass.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-29-cornerstonemi@mnselectboys
@@ -611,15 +611,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Newark\, NJ
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-01-31-njit@mnselectboys
+UID:treysen-cornillez-2027-01-31-newjerseyinstituteoftechnology@mnselectboy
+ s
 DTSTAMP:20260101T000000Z
 DTSTART:20270131T180000Z
 DTEND:20270131T200000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ NJIT
+SUMMARY:Treysen Cornillez (Mercy University) @ New Jersey Institute of Tech
+ nology
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Newark\, NJ
+LOCATION:Newark\, N.J.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-02-wisconsinlutherancollege@mnselectboys
@@ -667,15 +669,15 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Muncie\, IN
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-02-04-manhattan@mnselectboys
+UID:treysen-cornillez-2027-02-04-manhattanuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Manhattan
+SUMMARY:Treysen Cornillez (Mercy University) vs Manhattan University
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-04-concordiauniversitychicago@mnselectboys
@@ -872,15 +874,15 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
 LOCATION:Torrance\, CA
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-02-11-monroe@mnselectboys
+UID:treysen-cornillez-2027-02-11-monroeuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270212T000000Z
-DTEND:20270212T020000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ Monroe
+DTSTART:20270211T230000Z
+DTEND:20270212T010000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ Monroe University
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:New Rochelle\, NY
+LOCATION:New Rochelle\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-02-11-marianuniversity@mnselectboys
@@ -1015,7 +1017,7 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nMN Select matchup vs Drew
   Demarais (Long Island University)\nFull schedule: https://mnselectboys.tu
  ckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+University&range=
  all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-02-13-drewuniversity@mnselectboys
@@ -1085,15 +1087,15 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Fairfield\, Conn.
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-02-18-monroe@mnselectboys
+UID:treysen-cornillez-2027-02-18-monroeuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T000000Z
 DTEND:20270219T020000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Monroe
+SUMMARY:Treysen Cornillez (Mercy University) vs Monroe University
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-02-18-judsonil@mnselectboys
@@ -1141,15 +1143,15 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
 LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-02-20-daemen@mnselectboys
+UID:treysen-cornillez-2027-02-20-daemenuniversityny@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270220T170000Z
 DTEND:20270220T190000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Daemen
+SUMMARY:Treysen Cornillez (Mercy University) vs Daemen University (N.Y.)
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-02-20-simpsonuniversitycalif@mnselectboys
@@ -1290,6 +1292,18 @@ DESCRIPTION:Drew Demarais - Long Island University\nMN Select matchup vs Tr
 LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-02-25-liu@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270225T230000Z
+DTEND:20270226T010000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ LIU
+DESCRIPTION:Treysen Cornillez - Mercy University\nMN Select matchup vs Drew
+  Demarais (Long Island University)\nFull schedule: https://mnselectboys.tu
+ ckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+University&range=
+ all
+LOCATION:Brookville\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-02-25-newpaltz@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270226T000000Z
@@ -1299,18 +1313,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:New Paltz\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-02-25-liu@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270226T000000Z
-DTEND:20270226T020000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ LIU
-DESCRIPTION:Treysen Cornillez - Mercy University\nMN Select matchup vs Drew
-  Demarais (Long Island University)\nFull schedule: https://mnselectboys.tu
- ckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+University&range=
- all
-LOCATION:Brooklyn\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-02-25-rockforduniversity@mnselectboys
@@ -1556,7 +1558,7 @@ SUMMARY:Treysen Cornillez (Mercy University) vs FDU
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-06-saintxavieril@mnselectboys
@@ -1701,17 +1703,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
  ersity&range=all
 LOCATION:Kansas City\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-03-13-robertswesleyan@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270313T170000Z
-DTEND:20270313T190000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Roberts Wesleyan
-DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
- ersity&range=all
-LOCATION:Dobbs Ferry\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-03-13-manhattan@mnselectboys
@@ -1982,15 +1973,16 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Rochester\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-03-20-dominican@mnselectboys
+UID:treysen-cornillez-2027-03-20-dominicanuniversityofnewyork@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T230000Z
 DTEND:20270321T010000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ Dominican
+SUMMARY:Treysen Cornillez (Mercy University) @ Dominican University of New 
+ York
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Orangeburg\, NY
+LOCATION:Orangeburg\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-23-judsonil@mnselectboys
@@ -2096,15 +2088,15 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Wilberforce\, OH
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-03-26-stthomasaquinas@mnselectboys
+UID:treysen-cornillez-2027-03-26-stthomasaquinascollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270326T230000Z
 DTEND:20270327T010000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs St. Thomas Aquinas
+SUMMARY:Treysen Cornillez (Mercy University) vs St. Thomas Aquinas College
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-03-26-sandiegomesa@mnselectboys
@@ -2150,6 +2142,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Chicago\, IL
+END:VEVENT
+BEGIN:VEVENT
+UID:treysen-cornillez-2027-03-28-robertswesleyanuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270328T160000Z
+DTEND:20270328T180000Z
+SUMMARY:Treysen Cornillez (Mercy University) vs Roberts Wesleyan University
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-31-stevens@mnselectboys
@@ -2263,17 +2266,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Quincy\, IL
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-03-aic@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:Treysen Cornillez (Mercy University) @ AIC
-DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
- ersity&range=all
-LOCATION:Springfield\, MA
-END:VEVENT
-BEGIN:VEVENT
 UID:drew-demarais-2027-04-03-merrimack@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270403T170000Z
@@ -2283,6 +2275,18 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
 LOCATION:North Andover\, Mass. (Venue TBD)
+END:VEVENT
+BEGIN:VEVENT
+UID:treysen-cornillez-2027-04-03-americaninternationalcollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T170000Z
+DTEND:20270403T190000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ American International Colle
+ ge
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Springfield\, Mass.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-03-newyorkuniversity@mnselectboys
@@ -2429,15 +2433,15 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  ll
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-10-robertswesleyan@mnselectboys
+UID:treysen-cornillez-2027-04-10-robertswesleyanuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
-SUMMARY:Treysen Cornillez (Mercy University) @ Roberts Wesleyan
+DTSTART:20270410T170000Z
+DTEND:20270410T190000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ Roberts Wesleyan University
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Rochester\, NY
+LOCATION:Rochester\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-11-newmacchampionshipfinal@mnselectboys
@@ -2483,15 +2487,16 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Wilberforce\, OH
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-16-dominican@mnselectboys
+UID:treysen-cornillez-2027-04-16-dominicanuniversityofnewyork@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270416T230000Z
 DTEND:20270417T010000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Dominican
+SUMMARY:Treysen Cornillez (Mercy University) vs Dominican University of New
+  York
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-17-roosevelt@mnselectboys
@@ -2505,15 +2510,15 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-17-stthomasaquinas@mnselectboys
+UID:treysen-cornillez-2027-04-17-stthomasaquinascollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:Treysen Cornillez (Mercy University) @ St. Thomas Aquinas
+SUMMARY:Treysen Cornillez (Mercy University) @ St. Thomas Aquinas College
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Sparkill\, NY
+LOCATION:Sparkill\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-04-17-fdu@mnselectboys
@@ -2561,15 +2566,16 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Fort Valley\, GA
 END:VEVENT
 BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-24-aic@mnselectboys
+UID:treysen-cornillez-2027-04-24-americaninternationalcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270424T160000Z
 DTEND:20270424T180000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs AIC
+SUMMARY:Treysen Cornillez (Mercy University) vs American International Coll
+ ege
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
-LOCATION:Dobbs Ferry\, NY
+LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-04-24-marylandeasternshore@mnselectboys
@@ -2593,25 +2599,5 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
 LOCATION:Fort Valley\, GA
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-30-eccsemifinals@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:Treysen Cornillez (Mercy University) vs ECC Semifinals
-DESCRIPTION:Treysen Cornillez - Mercy University\nNeutral site\nFull schedu
- le: https://mnselectboys.tuckerpearcecreative.com/?player=Treysen+Cornille
- z+-+Mercy+University&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-05-01-eccfinal@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:Treysen Cornillez (Mercy University) vs ECC Final
-DESCRIPTION:Treysen Cornillez - Mercy University\nNeutral site\nFull schedu
- le: https://mnselectboys.tuckerpearcecreative.com/?player=Treysen+Cornille
- z+-+Mercy+University&range=all
 END:VEVENT
 END:VCALENDAR
