@@ -22,11 +22,10 @@ UID:ethan-jordheim-2027-01-15-morningside@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270116T010000Z
 DTEND:20270116T030000Z
-SUMMARY:Ethan Jordheim (Olivet Nazarene University) vs Morningside
-DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nFull
-  schedule: https://mnselectboys.tuckerpearcecreative.com/?player=Ethan+Jor
- dheim+-+Olivet+Nazarene+University&range=all
-LOCATION:Sioux City\, Iowa
+SUMMARY:Ethan Jordheim (Olivet Nazarene University) @ Morningside
+DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
+ ps://mnselectboys.tuckerpearcecreative.com/?player=Ethan+Jordheim+-+Olivet
+ +Nazarene+University&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-16-dordtia@mnselectboys
