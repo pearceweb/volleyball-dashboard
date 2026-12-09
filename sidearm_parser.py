@@ -169,7 +169,14 @@ def _split_into_blocks(lines):
             break
         sig = _date_time_signature(lines, i)
         if sig is not None:
+            # UWSP starts each game card with the date then a "/" line; that
+            # marks a new game even when two same-day matches both say "TBA".
+            card_start = i + 1 < n and lines[i + 1] == "/"
             if current_sig is None:
+                current_sig = sig
+            elif card_start and current:
+                blocks.append(current)
+                current = []
                 current_sig = sig
             elif sig[0] != current_sig[0]:
                 # different date - genuinely a new game
@@ -323,9 +330,15 @@ def _parse_block(block):
         if date_idx is not None:
             def _candidate(ln):
                 return not (_is_noise(ln) or "," in ln or ln.lower().startswith("hosted by"))
+            def _repeated_ok(ln):
+                # A name printed twice in a row is the opponent even with a
+                # comma ("University of California, Santa Cruz") or as "TBA".
+                return not (ln.lower() in NOISE_LINES or DATE_RE.match(ln)
+                            or TIME_RE.search(ln) or TIME_RE2.search(ln)
+                            or LOCATION_SHAPE_RE.match(ln) and not re.search(r"university|college", ln, re.I))
             rest = range(date_idx + 1, len(block))
             j = next((k for k in rest if k + 1 < len(block)
-                      and block[k] == block[k + 1] and _candidate(block[k])), None)
+                      and block[k] == block[k + 1] and _repeated_ok(block[k])), None)
             if j is None:
                 j = next((k for k in rest if _candidate(block[k])), None)
             if j is not None:

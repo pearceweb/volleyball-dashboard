@@ -213,6 +213,11 @@ def normalize_sidearm(entry):
             "streaming_url": None,
             "platform": "sidearm",
         })
+        # Some schools (UWSP) don't mark games "vs"/"at"; one played in the
+        # school's own city is a home game.
+        if (out[-1]["home_away"] == "neutral"
+                and normalize_city(out[-1]["location"]) == SCHOOL_HOME_CITY.get(entry["school"])):
+            out[-1]["home_away"] = "home"
     return out
 
 

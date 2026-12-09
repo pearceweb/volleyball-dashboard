@@ -56,7 +56,11 @@ Commits go straight to `main` (no pull-request workflow).
   game (parsing stops at "Score By Period"/"Related Headlines"), rankings
   on their own line ("vs" / "#14" / opponent — Park Gilbert, LIU), and gym
   names right after the city line ("Richmond, Ind." / "Lingle Court"), and
-  banners above the schedule (a block only starts at its date line). After
+  banners above the schedule (a block only starts at its date line), UWSP's
+  cards (date then "/" starts a game, even when two same-day matches are both
+  "TBA"; a name printed twice in a row is the opponent, commas and "TBA"
+  included), and no "vs"/"at" markers (a game in the school's own
+  `SCHOOL_HOME_CITY` is made a home game in the build). After
   any parser change, diff the output for every school before committing.
 - **Debugging a school's page** when its site is unreachable from where
   you are: run the manual "Debug a schedule page" workflow (GitHub's
