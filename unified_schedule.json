@@ -4298,6 +4298,25 @@
     "matchup_with": []
   },
   {
+    "player": "Treysen Cornillez",
+    "school": "Mercy University",
+    "date_iso": "2027-04-15",
+    "date_display": "Apr 15",
+    "time": "7 PM",
+    "tz": "America/New_York",
+    "start_utc": "2027-04-15T23:00:00Z",
+    "home_away": "home",
+    "opponent": "Dominican University of New York",
+    "location": "Dobbs Ferry, N.Y.",
+    "result": null,
+    "sets": null,
+    "status": null,
+    "streaming_label": null,
+    "streaming_url": null,
+    "platform": "sidearm",
+    "matchup_with": []
+  },
+  {
     "player": "Drew Demarais",
     "school": "Long Island University",
     "date_iso": "2027-04-16",
@@ -4314,17 +4333,7 @@
     "streaming_label": null,
     "streaming_url": null,
     "platform": "sidearm",
-    "matchup_with": [],
-    "same_city": {
-      "place": "the New York City area",
-      "with": [
-        {
-          "player": "Treysen Cornillez",
-          "school": "Mercy University",
-          "opponent": "Dominican University of New York"
-        }
-      ]
-    }
+    "matchup_with": []
   },
   {
     "player": "Ryan Michalak",
@@ -4344,35 +4353,6 @@
     "streaming_url": null,
     "platform": "sidearm",
     "matchup_with": []
-  },
-  {
-    "player": "Treysen Cornillez",
-    "school": "Mercy University",
-    "date_iso": "2027-04-16",
-    "date_display": "Apr 16",
-    "time": "7 PM",
-    "tz": "America/New_York",
-    "start_utc": "2027-04-16T23:00:00Z",
-    "home_away": "home",
-    "opponent": "Dominican University of New York",
-    "location": "Dobbs Ferry, N.Y.",
-    "result": null,
-    "sets": null,
-    "status": null,
-    "streaming_label": null,
-    "streaming_url": null,
-    "platform": "sidearm",
-    "matchup_with": [],
-    "same_city": {
-      "place": "the New York City area",
-      "with": [
-        {
-          "player": "Drew Demarais",
-          "school": "Long Island University",
-          "opponent": "FDU"
-        }
-      ]
-    }
   },
   {
     "player": "Kaleb Mhiripiri",

@@ -2453,6 +2453,18 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  ll
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-04-15-dominicanuniversityofnewyork@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270415T230000Z
+DTEND:20270416T010000Z
+SUMMARY:Treysen Cornillez (Mercy University) vs Dominican University of New
+  York
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Dobbs Ferry\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-04-16-roosevelt@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270416
@@ -2484,18 +2496,6 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
 LOCATION:Wilberforce\, OH
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-04-16-dominicanuniversityofnewyork@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270416T230000Z
-DTEND:20270417T010000Z
-SUMMARY:Treysen Cornillez (Mercy University) vs Dominican University of New
-  York
-DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
- ersity&range=all
-LOCATION:Dobbs Ferry\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-17-roosevelt@mnselectboys
