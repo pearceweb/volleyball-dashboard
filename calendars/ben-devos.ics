@@ -81,11 +81,23 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
 LOCATION:Stevens Point\, Wis.
 END:VEVENT
 BEGIN:VEVENT
-UID:ben-devos-2027-01-30-calvininvitational@mnselectboys
+UID:ben-devos-2027-01-30-universityofcaliforniasantacruz@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Ben DeVos (UW-Stevens Point) vs Calvin Invitational
+SUMMARY:Ben DeVos (UW-Stevens Point) vs University of California\, Santa Cr
+ uz
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
+ oint&range=all
+LOCATION:Plymouth\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-01-30-tba@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ben DeVos (UW-Stevens Point) vs TBA
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
@@ -270,6 +282,16 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Ben DeVos (UW-Stevens Point) vs Greenville University
+DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
+ ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
+LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-devos-2027-04-02-tba@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Ben DeVos (UW-Stevens Point) vs TBA
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
  ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
 LOCATION:Stevens Point\, Wis.
