@@ -309,6 +309,16 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Fond du Lac\, Wis.
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-01-23-santamonica@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Santa Monica
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-01-23-huntercollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270123T180000Z
@@ -362,6 +372,16 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Poughkeepsie\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-01-23-longbeach@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Long Beach
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-24-njit@mnselectboys
@@ -428,7 +448,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Moorpark
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Moorpark\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-01-28-missionuniversity@mnselectboys
@@ -452,6 +471,16 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Chicago\, IL
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-01-28-lapierce@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Connor Voss (Orange Coast College) vs LA Pierce
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-01-29-benedictineuniversity@mnselectboys
@@ -527,17 +556,6 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-01-29-lapierce@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270130T020000Z
-DTEND:20270130T040000Z
-SUMMARY:Connor Voss (Orange Coast College) vs LA Pierce
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-01-30-universityofcaliforniasantacruz@mnselectboys
@@ -657,13 +675,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-02-03-longbeach@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270204T020000Z
-DTEND:20270204T040000Z
+DTSTART:20270203T190000Z
+DTEND:20270203T210000Z
 SUMMARY:Connor Voss (Orange Coast College) @ Long Beach
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Long Beach\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-04-ballstateuniversity@mnselectboys
@@ -734,6 +751,16 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Grand Rapids\, Mich.
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-02-05-fullerton@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270205T210000Z
+DTEND:20270205T230000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Fullerton
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:drew-demarais-2027-02-05-sacredheart@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270205T230000Z
@@ -778,17 +805,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nNeutral site\nFull schedule: htt
  ps://mnselectboys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+C
  ollege&range=all
 LOCATION:Springfield\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-02-05-fullerton@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270206T020000Z
-DTEND:20270206T040000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Fullerton
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-06-centralstateuniversity@mnselectboys
@@ -879,7 +895,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ El Camino
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Torrance\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-02-11-monroeuniversity@mnselectboys
@@ -955,7 +970,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs Santa Monica
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-13-mckendree@mnselectboys
@@ -1069,7 +1083,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Antelope Valley
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Lancaster\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-18-ottawauniversity@mnselectboys
@@ -1139,17 +1152,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
-UID:connor-voss-2027-02-19-santabarbara@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270220T020000Z
-DTEND:20270220T040000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Santa Barbara
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Costa Mesa\, CA
-END:VEVENT
-BEGIN:VEVENT
 UID:treysen-cornillez-2027-02-20-daemenuniversityny@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270220T170000Z
@@ -1194,6 +1196,16 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Chicago\, IL
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-02-20-santabarbara@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270220T200000Z
+DTEND:20270220T220000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Santa Barbara
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-02-20-springfieldcollege@mnselectboys
@@ -1284,7 +1296,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs Grossmont
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-25-mercy@mnselectboys
@@ -1363,7 +1374,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Palomar
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:San Marcos\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-02-27-parkuniversitymo@mnselectboys
@@ -1452,7 +1462,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs San Diego Mesa
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-03-04-lasierrauniversity@mnselectboys
@@ -1530,17 +1539,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Gilbert\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-03-05-sandiegomiramar@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270306T020000Z
-DTEND:20270306T040000Z
-SUMMARY:Connor Voss (Orange Coast College) @ San Diego Miramar
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:San Diego\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-06-universityofjamestown@mnselectboys
@@ -1651,7 +1649,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs Irvine Valley
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-12-missourist@mnselectboys
@@ -1695,7 +1692,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Santiago Canyon
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Orange\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-13-missourist@mnselectboys
@@ -1773,7 +1769,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Golden West
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Huntington Beach\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-18-robertswesleyanuniversity@mnselectboys
@@ -1832,6 +1827,16 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Fort Wayne\, Ind.
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-03-19-grossmont@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+SUMMARY:Connor Voss (Orange Coast College) @ Grossmont
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-03-19-hopeinternationaluniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T010000Z
@@ -1842,17 +1847,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Fullerton\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-03-19-grossmont@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270320T010000Z
-DTEND:20270320T030000Z
-SUMMARY:Connor Voss (Orange Coast College) @ Grossmont
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:El Cajon\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-20-southwestbaptist@mnselectboys
@@ -2012,6 +2006,16 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-03-24-palomar@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270325T010000Z
+DTEND:20270325T030000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Palomar
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-03-24-benedictineuniversitymesa@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270325T010000Z
@@ -2022,17 +2026,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Gilbert\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-03-24-palomar@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270325T010000Z
-DTEND:20270325T030000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Palomar
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-25-avilauniversity@mnselectboys
@@ -2111,7 +2104,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ San Diego Mesa
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:San Diego\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-27-wheatoncollegemass@mnselectboys
@@ -2190,7 +2182,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs San Diego Miramar
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-04-01-stfrancisil@mnselectboys
@@ -2246,6 +2237,16 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:North Andover\, Mass.
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-04-02-irvinevalley@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T010000Z
+DTEND:20270403T030000Z
+SUMMARY:Connor Voss (Orange Coast College) @ Irvine Valley
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-04-02-themastersuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270403T010000Z
@@ -2255,17 +2256,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Gilbert\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-04-02-irvinevalley@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270403T010000Z
-DTEND:20270403T030000Z
-SUMMARY:Connor Voss (Orange Coast College) @ Irvine Valley
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Irvine\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-03-quincy@mnselectboys
@@ -2357,6 +2347,16 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  ll
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-04-07-santiagocanyon@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Santiago Canyon
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:henry-hudson-2027-04-07-lasierrauniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270408T010000Z
@@ -2366,17 +2366,6 @@ DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
 LOCATION:Riverside\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:connor-voss-2027-04-07-santiagocanyon@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270408T010000Z
-DTEND:20270408T030000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Santiago Canyon
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-04-08-sokauniversityofamerica@mnselectboys
@@ -2422,7 +2411,6 @@ SUMMARY:Connor Voss (Orange Coast College) vs Golden West
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-LOCATION:Costa Mesa\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-10-maryville@mnselectboys
@@ -2512,6 +2500,16 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
 LOCATION:Wilberforce\, OH
 END:VEVENT
 BEGIN:VEVENT
+UID:connor-voss-2027-04-16-tba@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270417T010000Z
+DTEND:20270417T030000Z
+SUMMARY:Connor Voss (Orange Coast College) vs TBA
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-04-17-roosevelt@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -2554,6 +2552,16 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
 LOCATION:Wilberforce\, OH
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-04-22-tba@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Connor Voss (Orange Coast College) @ TBA
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-04-23-marylandeasternshore@mnselectboys
@@ -2612,6 +2620,16 @@ DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
 LOCATION:Fort Valley\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-04-24-tba@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270425T010000Z
+DTEND:20270425T030000Z
+SUMMARY:Connor Voss (Orange Coast College) @ TBA
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2028-01-30-goshencollegeind@mnselectboys
