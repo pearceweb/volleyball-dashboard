@@ -134,8 +134,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-03-06-fdu@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
+DTSTART:20270306T170000Z
+DTEND:20270306T190000Z
 SUMMARY:Treysen Cornillez (Mercy University) vs FDU
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
@@ -214,8 +214,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-04-17-stthomasaquinascollege@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTART:20270417T160000Z
+DTEND:20270417T180000Z
 SUMMARY:Treysen Cornillez (Mercy University) @ St. Thomas Aquinas College
 DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
