@@ -305,7 +305,7 @@
         "video_url": "/links/ncdanr"
       }
     ],
-    "error": null
+    "error": "page returned 0 games (had 30 last run) - site down or changed?"
   },
   {
     "player": "Connor Voss",
@@ -573,6 +573,6 @@
         "video_url": null
       }
     ],
-    "error": null
+    "error": "page returned 0 games (had 26 last run) - site down or changed?"
   }
 ]
