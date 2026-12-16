@@ -752,6 +752,25 @@
     "matchup_with": []
   },
   {
+    "player": "Ryan Michalak",
+    "school": "Rockhurst University",
+    "date_iso": "2027-01-26",
+    "date_display": "Jan 26",
+    "time": null,
+    "tz": "America/Chicago",
+    "start_utc": null,
+    "home_away": "home",
+    "opponent": "Mission University",
+    "location": "Kansas City, MO",
+    "result": null,
+    "sets": null,
+    "status": null,
+    "streaming_label": null,
+    "streaming_url": null,
+    "platform": "sidearm",
+    "matchup_with": []
+  },
+  {
     "player": "Colson Pearce",
     "school": "North Park University",
     "date_iso": "2027-01-26",
@@ -825,25 +844,6 @@
     "streaming_label": null,
     "streaming_url": null,
     "platform": "presto",
-    "matchup_with": []
-  },
-  {
-    "player": "Ryan Michalak",
-    "school": "Rockhurst University",
-    "date_iso": "2027-01-28",
-    "date_display": "Jan 28",
-    "time": null,
-    "tz": "America/Chicago",
-    "start_utc": null,
-    "home_away": "home",
-    "opponent": "Mission University",
-    "location": "Kansas City, MO",
-    "result": null,
-    "sets": null,
-    "status": null,
-    "streaming_label": null,
-    "streaming_url": null,
-    "platform": "sidearm",
     "matchup_with": []
   },
   {

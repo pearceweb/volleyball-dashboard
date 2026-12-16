@@ -429,6 +429,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
 LOCATION:Buffalo\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:ryan-michalak-2027-01-26-missionuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Ryan Michalak (Rockhurst University) vs Mission University
+DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
+ ersity&range=all
+LOCATION:Kansas City\, MO
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-26-clarkeia@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270126T233000Z
@@ -471,17 +482,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Moorpark
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:ryan-michalak-2027-01-28-missionuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Ryan Michalak (Rockhurst University) vs Mission University
-DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
- ersity&range=all
-LOCATION:Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-01-28-illinoisinstituteoftechnology@mnselectboys

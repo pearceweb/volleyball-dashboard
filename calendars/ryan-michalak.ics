@@ -64,10 +64,10 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
-UID:ryan-michalak-2027-01-28-missionuniversity@mnselectboys
+UID:ryan-michalak-2027-01-26-missionuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:Ryan Michalak (Rockhurst University) vs Mission University
 DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Ryan+Michalak+-+Rockhurst+Univ
