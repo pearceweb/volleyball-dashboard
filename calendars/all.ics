@@ -40,7 +40,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) @ University of Charlest
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Charleston\, WV
+LOCATION:Charleston\, W.Va.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-01-13-stanford@mnselectboys
@@ -63,7 +63,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) @ Northern Kentucky Univ
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Highland Heights\, KY
+LOCATION:Highland Heights\, Ky.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-01-14-manhattanuniversity@mnselectboys
@@ -164,6 +164,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nFull schedule: htt
  +Nazarene+University&range=all
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-01-16-adriancollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Adrian College
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:drew-demarais-2027-01-16-menlo@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270116T210000Z
@@ -220,18 +231,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nMN Select matchup vs Kale
 LOCATION:Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
-UID:kaleb-mhiripiri-2027-01-22-rockhurstuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Kaleb Mhiripiri (Central State University) @ Rockhurst University
-DESCRIPTION:Kaleb Mhiripiri - Central State University\nMN Select matchup v
- s Ryan Michalak (Rockhurst University)\nFull schedule: https://mnselectboy
- s.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Central+State+Univers
- ity&range=all
-LOCATION:Kansas City\, MO
-END:VEVENT
-BEGIN:VEVENT
 UID:colson-pearce-2027-01-22-aurorauniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270122T190000Z
@@ -274,6 +273,18 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
 LOCATION:Fond du Lac\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-01-22-rockhurstuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Rockhurst University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nMN Select matchup v
+ s Ryan Michalak (Rockhurst University)\nFull schedule: https://mnselectboy
+ s.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Central+State+Univers
+ ity&range=all
+LOCATION:Kansas City\, Mo.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-01-22-uhsp@mnselectboys
@@ -339,6 +350,18 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nNeutral site\nWatc
  h: https://www.onutigers.com/links/ncdanr\nFull schedule: https://mnselect
  boys.tuckerpearcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+Uni
  versity&range=all
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-01-23-southwestbaptistuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Southwest Baptist Univ
+ ersity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Bolivar\, Mo.
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-01-23-westminstercollegemo@mnselectboys
@@ -535,6 +558,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-01-29-leesmcraecollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T230000Z
+DTEND:20270130T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Lees-McRae College
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:treysen-cornillez-2027-01-29-merrimackcollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270130T000000Z
@@ -626,6 +660,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-01-30-leesmcraecollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270130T200000Z
+DTEND:20270130T220000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Lees-McRae College
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-01-30-rutgersnewark@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270130T210000Z
@@ -648,6 +693,17 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
 LOCATION:Newark\, N.J.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-02-mountsaintjosephuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T230000Z
+DTEND:20270203T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Mount Saint Joseph Uni
+ versity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-02-wisconsinlutherancollege@mnselectboys
@@ -819,18 +875,6 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nMN Select matchup vs Kale
 LOCATION:Wilberforce\, OH
 END:VEVENT
 BEGIN:VEVENT
-UID:kaleb-mhiripiri-2027-02-06-rockhurstuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Kaleb Mhiripiri (Central State University) vs Rockhurst University
-DESCRIPTION:Kaleb Mhiripiri - Central State University\nMN Select matchup v
- s Ryan Michalak (Rockhurst University)\nFull schedule: https://mnselectboy
- s.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Central+State+Univers
- ity&range=all
-LOCATION:Wilberforce\, OH
-END:VEVENT
-BEGIN:VEVENT
 UID:ben-devos-2027-02-06-adriancollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270206T210000Z
@@ -862,6 +906,18 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Springfield\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-06-rockhurstuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Rockhurst University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nMN Select matchup v
+ s Ryan Michalak (Rockhurst University)\nFull schedule: https://mnselectboy
+ s.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Central+State+Univers
+ ity&range=all
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-09-concordiauniversitywi@mnselectboys
@@ -960,6 +1016,16 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Poughkeepsie\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-12-maryvilleuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270212T230000Z
+DTEND:20270213T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Maryville University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-02-12-santamonica@mnselectboys
@@ -1152,6 +1218,16 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-19-rooseveltuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T230000Z
+DTEND:20270220T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Roosevelt University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:treysen-cornillez-2027-02-20-daemenuniversityny@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270220T170000Z
@@ -1253,6 +1329,16 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-20-rooseveltuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Roosevelt University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-02-20-californialutheranuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270221T010000Z
@@ -1275,6 +1361,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-02-24-maryvilleuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270224T230000Z
+DTEND:20270225T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Maryville University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-24-carthagecollege@mnselectboys
@@ -1486,6 +1583,17 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Honolulu\, Hawaii
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-03-04-quincyuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Quincy University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:ben-devos-2027-03-04-maranathabaptistuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270305T010000Z
@@ -1527,6 +1635,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Albany\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-03-05-quincyuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T230000Z
+DTEND:20270306T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Quincy University
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-03-05-sokauniversityofamerica@mnselectboys
@@ -1594,7 +1713,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) vs Daemen University
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Wilberforce\, OH
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-06-hobartcollege@mnselectboys
@@ -1673,6 +1792,17 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Brooklyn\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-03-12-newberrycollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270312T230000Z
+DTEND:20270313T010000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Newberry College
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Newberry\, S.C.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-12-sokaca@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270313T000000Z
@@ -1736,6 +1866,17 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Dubuque\, IA
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-03-13-newberrycollege@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270313T220000Z
+DTEND:20270314T000000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Newberry College
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Newberry\, S.C.
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-03-13-benedictineuniversity@mnselectboys
@@ -2082,7 +2223,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) vs University of Charles
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Wilberforce\, OH
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-03-26-stthomasaquinascollege@mnselectboys
@@ -2149,6 +2290,18 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
  selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
  ersity&range=all
 LOCATION:Dobbs Ferry\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-03-31-kentuckystateuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270331T220000Z
+DTEND:20270401T000000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Kentucky State Univer
+ sity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-31-stevens@mnselectboys
@@ -2303,6 +2456,18 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-04-03-kentuckystateuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T190000Z
+DTEND:20270403T210000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) @ Kentucky State Univers
+ ity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Frankfort\, Ky.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-04-03-augustanacollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270403T200000Z
@@ -2391,6 +2556,18 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Kansas City\, MO
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-04-09-edwardwatersuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270409T220000Z
+DTEND:20270410T000000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Edward Waters Univers
+ ity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-04-09-viterbo@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270410T000000Z
@@ -2445,6 +2622,18 @@ DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
 LOCATION:Rochester\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-04-10-edwardwatersuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270410T190000Z
+DTEND:20270410T210000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Edward Waters Univers
+ ity
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
+ s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
+ l+State+University&range=all
+LOCATION:Wilberforce\, Ohio
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-04-11-newmacchampionshipfinal@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270411
@@ -2489,15 +2678,15 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Hackensack\, N.J.
 END:VEVENT
 BEGIN:VEVENT
-UID:kaleb-mhiripiri-2027-04-16-benedictcollege@mnselectboys
+UID:kaleb-mhiripiri-2027-04-16-benedictuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270416T220000Z
 DTEND:20270417T000000Z
-SUMMARY:Kaleb Mhiripiri (Central State University) vs Benedict College
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Benedict University
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Wilberforce\, OH
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-04-16-tba@mnselectboys
@@ -2543,15 +2732,15 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:Hackensack\, N.J.
 END:VEVENT
 BEGIN:VEVENT
-UID:kaleb-mhiripiri-2027-04-17-benedictcollege@mnselectboys
+UID:kaleb-mhiripiri-2027-04-17-benedictuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
-DTSTART:20270417T170000Z
-DTEND:20270417T190000Z
-SUMMARY:Kaleb Mhiripiri (Central State University) vs Benedict College
+DTSTART:20270417T190000Z
+DTEND:20270417T210000Z
+SUMMARY:Kaleb Mhiripiri (Central State University) vs Benedict University
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Wilberforce\, OH
+LOCATION:Wilberforce\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-04-22-tba@mnselectboys
@@ -2584,7 +2773,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) @ Fort Valley State Univ
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Fort Valley\, GA
+LOCATION:Fort Valley\, Ga.
 END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-04-24-americaninternationalcollege@mnselectboys
@@ -2619,7 +2808,7 @@ SUMMARY:Kaleb Mhiripiri (Central State University) @ Fort Valley State Univ
 DESCRIPTION:Kaleb Mhiripiri - Central State University\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhiripiri+-+Centra
  l+State+University&range=all
-LOCATION:Fort Valley\, GA
+LOCATION:Fort Valley\, Ga.
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-04-24-tba@mnselectboys
@@ -2630,6 +2819,32 @@ SUMMARY:Connor Voss (Orange Coast College) @ TBA
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-04-26-siacchampionshiptournamentsemifinals@mnselec
+ tboys
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Kaleb Mhiripiri (Central State University) vs SIAC Championship Tou
+ rnament - Semifinals
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nNeutral site\nFull 
+ schedule: https://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhir
+ ipiri+-+Central+State+University&range=all
+LOCATION:Fort Valley\, Ga.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleb-mhiripiri-2027-04-27-siacchampionshiptournamentfinals@mnselectboy
+ s
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Kaleb Mhiripiri (Central State University) vs SIAC Championship Tou
+ rnament - Finals
+DESCRIPTION:Kaleb Mhiripiri - Central State University\nNeutral site\nFull 
+ schedule: https://mnselectboys.tuckerpearcecreative.com/?player=Kaleb+Mhir
+ ipiri+-+Central+State+University&range=all
+LOCATION:Fort Valley\, Ga.
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2028-01-30-goshencollegeind@mnselectboys
