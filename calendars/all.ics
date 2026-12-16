@@ -1860,6 +1860,18 @@ DESCRIPTION:Ryan Michalak - Rockhurst University\nFull schedule: https://mn
 LOCATION:Bolivar\, MO
 END:VEVENT
 BEGIN:VEVENT
+UID:treysen-cornillez-2027-03-20-dominicanuniversityofnewyork@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270320T160000Z
+DTEND:20270320T180000Z
+SUMMARY:Treysen Cornillez (Mercy University) @ Dominican University of New 
+ York
+DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
+ selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
+ ersity&range=all
+LOCATION:Orangeburg\, N.Y.
+END:VEVENT
+BEGIN:VEVENT
 UID:drew-demarais-2027-03-20-dyouville@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T170000Z
@@ -1969,18 +1981,6 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
  mnselectboys.tuckerpearcecreative.com/?player=Drew+Demarais+-+Long+Island+
  University&range=all
 LOCATION:Rochester\, N.Y.
-END:VEVENT
-BEGIN:VEVENT
-UID:treysen-cornillez-2027-03-20-dominicanuniversityofnewyork@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270320T230000Z
-DTEND:20270321T010000Z
-SUMMARY:Treysen Cornillez (Mercy University) @ Dominican University of New 
- York
-DESCRIPTION:Treysen Cornillez - Mercy University\nFull schedule: https://mn
- selectboys.tuckerpearcecreative.com/?player=Treysen+Cornillez+-+Mercy+Univ
- ersity&range=all
-LOCATION:Orangeburg\, N.Y.
 END:VEVENT
 BEGIN:VEVENT
 UID:ethan-jordheim-2027-03-23-judsonil@mnselectboys
