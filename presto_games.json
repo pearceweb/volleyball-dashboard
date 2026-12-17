@@ -315,16 +315,6 @@
       {
         "date": "January 23",
         "home_away": "home",
-        "opponent": "Santa Monica",
-        "location": null,
-        "result": null,
-        "sets": null,
-        "status": "9:00 AM PST",
-        "video_url": null
-      },
-      {
-        "date": "January 23",
-        "home_away": "home",
         "opponent": "Long Beach",
         "location": null,
         "result": null,
@@ -573,6 +563,6 @@
         "video_url": null
       }
     ],
-    "error": "page returned 0 games (had 26 last run) - site down or changed?"
+    "error": null
   }
 ]
