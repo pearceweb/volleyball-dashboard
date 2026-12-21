@@ -180,6 +180,28 @@ def start_utc(date_iso, time_text, tz):
     return local.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# Schools whose schedule lists each game's LOCAL time (LIU since Dec 2026:
+# "6 p.m." at Stanford and at Hawaii, where it used to give 9 and 11 p.m.
+# Eastern). Their times are read in the game location's time zone.
+LOCAL_TIME_SCHOOLS = {"Long Island University"}
+STATE_TZ = {
+    "CA": "America/Los_Angeles", "OR": "America/Los_Angeles", "WA": "America/Los_Angeles",
+    "NV": "America/Los_Angeles", "AZ": "America/Phoenix", "HI": "Pacific/Honolulu",
+    "CO": "America/Denver", "UT": "America/Denver", "NM": "America/Denver",
+    "IL": "America/Chicago", "WI": "America/Chicago", "MN": "America/Chicago",
+    "IA": "America/Chicago", "MO": "America/Chicago", "KS": "America/Chicago",
+    "TX": "America/Chicago", "TN": "America/Chicago", "AL": "America/Chicago",
+}
+
+
+def game_tz(school, location, label):
+    if not label and school in LOCAL_TIME_SCHOOLS:
+        city = normalize_city(location)
+        if city and city.split(", ")[1] in STATE_TZ:
+            return STATE_TZ[city.split(", ")[1]]
+    return resolve_tz(school, label)
+
+
 def normalize_sidearm(entry):
     year = resolve_year(entry["url"], "sidearm")
     if year is None:
@@ -192,7 +214,7 @@ def normalize_sidearm(entry):
     out = []
     for g in entry.get("games", []):
         date_iso = parse_iso_date(g.get("date"), year)
-        tz = resolve_tz(entry["school"], g.get("tz"))
+        tz = game_tz(entry["school"], g.get("location"), g.get("tz"))
         out.append({
             "player": entry["player"],
             "school": entry["school"],

@@ -49,7 +49,9 @@ Commits go straight to `main` (no pull-request workflow).
 - **Outage safety**: if a school's fetch errors, or suddenly returns 0 games
   when it had some, the last good games are kept and an error is recorded.
 - **Time zones**: schools list times in their own zone unless labelled
-  ("Noon ET", Presto "7:00 PM CST"). The build stores `tz` + exact
+  ("Noon ET", Presto "7:00 PM CST"). Exception: schools in
+  `LOCAL_TIME_SCHOOLS` (LIU since Dec 2026) list each game's local time, so
+  the build uses the game location's zone (`STATE_TZ`). The build stores `tz` + exact
   `start_utc`; the page shows the visitor's zone plus "local" time at the
   game; calendars use UTC.
 - **Parser gotchas (Sidearm)**: same-day doubleheaders with times on their own
