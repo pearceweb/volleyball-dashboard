@@ -210,6 +210,18 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Aurora\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-01-22-williampennuniversityiowa@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270122T200000Z
+DTEND:20270122T220000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs William Penn University
+  (Iowa)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-01-22-trineuniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270122T220000Z
@@ -331,6 +343,17 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-01-23-aquinascollegemich@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Aquinas College (Mich.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
 UID:connor-voss-2027-01-23-longbeach@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270123T230000Z
@@ -450,6 +473,17 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
 LOCATION:Stevens Point\, Wis.
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-01-29-goshencollegeind@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T200000Z
+DTEND:20270129T220000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Goshen College (Ind.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Fullerton\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:ben-devos-2027-01-29-edgewooduniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270129T203000Z
@@ -538,6 +572,18 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Plymouth\, Wis.
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-01-30-morningsideuniversityiowa@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270130T160000Z
+DTEND:20270130T180000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Morningside University 
+ (Iowa)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Fullerton\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-01-30-adriancollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270130T170000Z
@@ -583,6 +629,18 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
 LOCATION:Bourbonnais\, Ill.
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-01-30-betheluniversityind@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270130T200000Z
+DTEND:20270130T220000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Bethel University (Ind.
+ )
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Fullerton\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:colin-nathan-2027-01-30-rutgersnewark@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270130T210000Z
@@ -592,6 +650,18 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Newark\, NJ
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-01-30-mountvernonnazareneuniversityohio@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270130T220000Z
+DTEND:20270131T000000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Mount Vernon Nazarene U
+ niversity (Ohio)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Fullerton\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:treysen-cornillez-2027-01-31-newjerseyinstituteoftechnology@mnselectboy
@@ -829,6 +899,30 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-02-10-pacificunioncollegecalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270210T233000Z
+DTEND:20270211T013000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Pacific Union College (
+ Calif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-02-10-pacificunioncollegecalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270211T013000Z
+DTEND:20270211T033000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Pacific Union College (
+ Calif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:connor-voss-2027-02-10-elcamino@mnselectboys
@@ -1116,7 +1210,7 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) @ Simpson University (Cali
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Redding\, CA
+LOCATION:Redding\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-02-20-calumetcollegeofstjosephind@mnselectboys
@@ -1129,6 +1223,18 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
  s://mnselectboys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+P
  oint&range=all
 LOCATION:La Crosse\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-02-20-simpsonuniversitycalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270220T200000Z
+DTEND:20270220T220000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ Simpson University (Cali
+ f.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Redding\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-20-lorascollege@mnselectboys
@@ -1161,18 +1267,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  oys.tuckerpearcecreative.com/?player=Colin+Nathan+-+Vassar+College&range=a
  ll
 LOCATION:Springfield\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2027-02-20-simpsonuniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270220T210000Z
-DTEND:20270220T230000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Simpson University (Cali
- f.)
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Redding\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-devos-2027-02-20-viterbouniversitywis@mnselectboys
@@ -1209,6 +1303,30 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-02-21-pacificunioncollegecalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270221T190000Z
+DTEND:20270221T210000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ Pacific Union College (C
+ alif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Angwin\, Calif.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-02-21-pacificunioncollegecalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270221T220000Z
+DTEND:20270222T000000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ Pacific Union College (C
+ alif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Angwin\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:ethan-jordheim-2027-02-22-governorsstate@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270223T010000Z
@@ -1219,6 +1337,18 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-02-24-arizonachristianuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Arizona Christian Unive
+ rsity
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-02-24-carthagecollege@mnselectboys
@@ -1296,7 +1426,7 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) @ Benedictine University M
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Mesa\, AZ
+LOCATION:Mesa\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:drew-demarais-2027-02-26-georgemason@mnselectboys
@@ -1409,17 +1539,6 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  ge&range=all
 END:VEVENT
 BEGIN:VEVENT
-UID:henry-hudson-2027-03-04-lasierrauniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs La Sierra University
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Gilbert\, AZ
-END:VEVENT
-BEGIN:VEVENT
 UID:drew-demarais-2027-03-04-hawaii@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270304T230000Z
@@ -1439,6 +1558,17 @@ SUMMARY:Ben DeVos (UW-Stevens Point) vs Maranatha Baptist  University
 DESCRIPTION:Ben DeVos - UW-Stevens Point\nFull schedule: https://mnselectbo
  ys.tuckerpearcecreative.com/?player=Ben+DeVos+-+UW-Stevens+Point&range=all
 LOCATION:Stevens Point\, Wis.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-03-04-lasierrauniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs La Sierra University
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-05-universityofjamestown@mnselectboys
@@ -1483,7 +1613,7 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) vs Soka University of Amer
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Gilbert\, AZ
+LOCATION:Mesa\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-06-universityofjamestown@mnselectboys
@@ -1587,6 +1717,17 @@ DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  ge&range=all
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-03-11-ouaz@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270312T010000Z
+DTEND:20270312T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs OUAZ
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
 UID:ryan-michalak-2027-03-12-missourist@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270312
@@ -1629,6 +1770,18 @@ SUMMARY:Connor Voss (Orange Coast College) @ Santiago Canyon
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-03-12-arizonachristianuniversity@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270313T023000Z
+DTEND:20270313T043000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ Arizona Christian Univer
+ sity
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Glendale\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-13-missourist@mnselectboys
@@ -1764,6 +1917,18 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Fort Wayne\, Ind.
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-03-19-hopeinternationaluniversitycalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ Hope International Unive
+ rsity (Calif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Fullerton\, Calif.
+END:VEVENT
+BEGIN:VEVENT
 UID:connor-voss-2027-03-19-grossmont@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T010000Z
@@ -1772,18 +1937,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Grossmont
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2027-03-19-hopeinternationaluniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270320T010000Z
-DTEND:20270320T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Hope International Unive
- rsity
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Fullerton\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-20-southwestbaptist@mnselectboys
@@ -1887,15 +2040,16 @@ DESCRIPTION:Ben DeVos - UW-Stevens Point\nNeutral site\nFull schedule: http
 LOCATION:Franklin\, Ind.
 END:VEVENT
 BEGIN:VEVENT
-UID:henry-hudson-2027-03-20-themastersuniversity@mnselectboys
+UID:henry-hudson-2027-03-20-themastersuniversitycalif@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270320T200000Z
 DTEND:20270320T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ The Master's University
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ The Master's University 
+ (Calif.)
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Santa Clarita\, CA
+LOCATION:Santa Clarita\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:colson-pearce-2027-03-20-hobartcollege@mnselectboys
@@ -1943,16 +2097,6 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
 LOCATION:Chicago\, IL
 END:VEVENT
 BEGIN:VEVENT
-UID:connor-voss-2027-03-24-palomar@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270325T010000Z
-DTEND:20270325T030000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Palomar
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-END:VEVENT
-BEGIN:VEVENT
 UID:henry-hudson-2027-03-24-benedictineuniversitymesa@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270325T010000Z
@@ -1962,7 +2106,17 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) vs Benedictine University
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Gilbert\, AZ
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-03-24-palomar@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270325T010000Z
+DTEND:20270325T030000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Palomar
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-03-25-avilauniversity@mnselectboys
@@ -1986,6 +2140,17 @@ DESCRIPTION:Ethan Jordheim - Olivet Nazarene University\nWatch: https://www
  rcecreative.com/?player=Ethan+Jordheim+-+Olivet+Nazarene+University&range=
  all
 LOCATION:Bourbonnais\, Ill.
+END:VEVENT
+BEGIN:VEVENT
+UID:henry-hudson-2027-03-25-ouaz@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270326T010000Z
+DTEND:20270326T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) @ OUAZ
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Surprise\, Ariz.
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-03-26-emersoncollege@mnselectboys
@@ -2162,6 +2327,18 @@ DESCRIPTION:Drew Demarais - Long Island University\nFull schedule: https://
 LOCATION:North Andover\, Mass.
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-04-02-themastersuniversitycalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T010000Z
+DTEND:20270403T030000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs The Master's University
+  (Calif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
 UID:connor-voss-2027-04-02-irvinevalley@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270403T010000Z
@@ -2170,17 +2347,6 @@ SUMMARY:Connor Voss (Orange Coast College) @ Irvine Valley
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2027-04-02-themastersuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270403T010000Z
-DTEND:20270403T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs The Master's University
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Gilbert\, AZ
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-03-quincy@mnselectboys
@@ -2228,6 +2394,18 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
 LOCATION:Poughkeepsie\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:henry-hudson-2027-04-03-hopeinternationaluniversitycalif@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270403T200000Z
+DTEND:20270403T220000Z
+SUMMARY:Henry Hudson (Park University (Gilbert)) vs Hope International Univ
+ ersity (Calif.)
+DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
+ //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
+ sity+(Gilbert)&range=all
+LOCATION:Mesa\, Ariz.
+END:VEVENT
+BEGIN:VEVENT
 UID:colson-pearce-2027-04-03-augustanacollege@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270403T200000Z
@@ -2237,18 +2415,6 @@ DESCRIPTION:Colson Pearce - North Park University\nFull schedule: https://m
  nselectboys.tuckerpearcecreative.com/?player=Colson+Pearce+-+North+Park+Un
  iversity&range=all
 LOCATION:Chicago\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2027-04-03-hopeinternationaluniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270403T200000Z
-DTEND:20270403T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Hope International Univ
- ersity
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, AZ
 END:VEVENT
 BEGIN:VEVENT
 UID:colin-nathan-2027-04-03-bardcollege@mnselectboys
@@ -2272,16 +2438,6 @@ DESCRIPTION:Colin Nathan - Vassar College\nFull schedule: https://mnselectb
  ll
 END:VEVENT
 BEGIN:VEVENT
-UID:connor-voss-2027-04-07-santiagocanyon@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20270408T010000Z
-DTEND:20270408T030000Z
-SUMMARY:Connor Voss (Orange Coast College) vs Santiago Canyon
-DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
- lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
- ge&range=all
-END:VEVENT
-BEGIN:VEVENT
 UID:henry-hudson-2027-04-07-lasierrauniversity@mnselectboys
 DTSTAMP:20260101T000000Z
 DTSTART:20270408T010000Z
@@ -2290,7 +2446,17 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) @ La Sierra University
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Riverside\, CA
+LOCATION:Riverside\, Calif.
+END:VEVENT
+BEGIN:VEVENT
+UID:connor-voss-2027-04-07-santiagocanyon@mnselectboys
+DTSTAMP:20260101T000000Z
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+SUMMARY:Connor Voss (Orange Coast College) vs Santiago Canyon
+DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
+ lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
+ ge&range=all
 END:VEVENT
 BEGIN:VEVENT
 UID:henry-hudson-2027-04-08-sokauniversityofamerica@mnselectboys
@@ -2302,7 +2468,7 @@ SUMMARY:Henry Hudson (Park University (Gilbert)) @ Soka University of Ameri
 DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
  //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
  sity+(Gilbert)&range=all
-LOCATION:Aliso Viejo\, CA
+LOCATION:Aliso Viejo\, Calif.
 END:VEVENT
 BEGIN:VEVENT
 UID:ryan-michalak-2027-04-09-maryville@mnselectboys
@@ -2509,279 +2675,5 @@ SUMMARY:Connor Voss (Orange Coast College) @ TBA
 DESCRIPTION:Connor Voss - Orange Coast College\nFull schedule: https://mnse
  lectboys.tuckerpearcecreative.com/?player=Connor+Voss+-+Orange+Coast+Colle
  ge&range=all
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-30-goshencollegeind@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280130T160000Z
-DTEND:20280130T180000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Goshen College (Ind.) -
-  W 3-2
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary-of-the-Woods\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-30-rockforduniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280130T200000Z
-DTEND:20280130T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Rockford University - W
-  3-2
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary-of-the-Woods\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-30-saintmaryofthewoodscollege@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280130T230000Z
-DTEND:20280131T010000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Saint Mary-of-the-Woods
-  College - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary of the Woods\, Ind\,
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-30-clarkeuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280131T010000Z
-DTEND:20280131T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Clarke University - L 0
- -3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary-of-the-Woods\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-31-simpsonuniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280131T150000Z
-DTEND:20280131T170000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Simpson University (Cal
- if.) - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary-of-the-Woods\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-01-31-rochesterchristianuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280131T180000Z
-DTEND:20280131T200000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Rochester Christian Uni
- versity - W 3-0
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Saint Mary-of-the-Woods\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-02-01-indianauniversityeast@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280201T190000Z
-DTEND:20280201T210000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Indiana University East
-  - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nNeutral site\nFull sc
- hedule: https://mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson
- +-+Park+University+(Gilbert)&range=all
-LOCATION:Richmond\, Ind.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-02-08-westcliffuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280208T210000Z
-DTEND:20280208T230000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Westcliff University - 
- L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-02-27-benedictineuniversitymesa@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280228T010000Z
-DTEND:20280228T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Benedictine University M
- esa - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-06-sokauniversityofamerica@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280307T010000Z
-DTEND:20280307T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Soka University of Ameri
- ca - W 3-1
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Aliso Viejo\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-07-lasierrauniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280308T041000Z
-DTEND:20280308T061000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ La Sierra University - L
-  0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Riverside\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-11-viterbouniversitywis@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280312T010000Z
-DTEND:20280312T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Viterbo University (Wis
- .) - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-13-hopeinternationaluniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280314T010000Z
-DTEND:20280314T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Hope International Univ
- ersity (Calif.) - W 3-0
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-14-themastersuniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280314T200000Z
-DTEND:20280314T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs The Master's University
-  (Calif.) - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-19-ouaz@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280320T010000Z
-DTEND:20280320T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs OUAZ - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-21-arizonachristianuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280321T200000Z
-DTEND:20280321T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Arizona Christian Univer
- sity - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Glendale\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-27-themastersuniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280328T010000Z
-DTEND:20280328T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ The Master's University 
- (Calif.) - L 1-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Santa Clarita\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-28-hopeinternationaluniversitycalif@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280328T200000Z
-DTEND:20280328T220000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ Hope International Unive
- rsity (Calif.) - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Fullerton\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-03-31-arizonachristianuniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280401T010000Z
-DTEND:20280401T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Arizona Christian Unive
- rsity - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-04-02-ouaz@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280403T010000Z
-DTEND:20280403T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) @ OUAZ - L 1-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Surprise\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-04-07-benedictineuniversitymesa@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280408T010000Z
-DTEND:20280408T030000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Benedictine University 
- Mesa - L 0-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-04-10-sokauniversityofamerica@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280411T020000Z
-DTEND:20280411T040000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs Soka University of Amer
- ica - W 3-0
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Mesa\, Ariz.
-END:VEVENT
-BEGIN:VEVENT
-UID:henry-hudson-2028-04-11-lasierrauniversity@mnselectboys
-DTSTAMP:20260101T000000Z
-DTSTART:20280412T033000Z
-DTEND:20280412T053000Z
-SUMMARY:Henry Hudson (Park University (Gilbert)) vs La Sierra University - 
- L 1-3
-DESCRIPTION:Henry Hudson - Park University (Gilbert)\nFull schedule: https:
- //mnselectboys.tuckerpearcecreative.com/?player=Henry+Hudson+-+Park+Univer
- sity+(Gilbert)&range=all
-LOCATION:Chandler\, Ariz.
 END:VEVENT
 END:VCALENDAR
