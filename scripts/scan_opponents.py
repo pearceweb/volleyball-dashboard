@@ -33,9 +33,9 @@ MVB_SLUGS = ["mens-volleyball", "mvb", "mvball", "m-volley", "mvolley", "mens-vo
 SLUG_RE = re.compile(r"/sports/([^/?#]+)/")
 # Our schools to look for: schedule page of last season + names opponents use.
 TARGETS = {
-    "Park University (Gilbert)": (
-        "https://gilbert.parkathletics.com/sports/mens-volleyball/schedule/2026",
-        ["park"]),  # loose on purpose: Park's two campuses are told apart by hand
+    # Empty since Dec 2026: every player's school has posted its schedule.
+    # Add "School": (last season's schedule URL, [names opponents use])
+    # for a school that hasn't posted yet.
 }
 SKIP_HOSTS = re.compile(r"facebook|twitter|x\.com|instagram|youtube|tiktok|sidearm|"
                         r"flosports|espn|hudl|google|apple\.com|stats|prestosports|"
