@@ -33,9 +33,6 @@ MVB_SLUGS = ["mens-volleyball", "mvb", "mvball", "m-volley", "mvolley", "mens-vo
 SLUG_RE = re.compile(r"/sports/([^/?#]+)/")
 # Our schools to look for: schedule page of last season + names opponents use.
 TARGETS = {
-    "Central State University": (
-        "https://maraudersports.com/sports/mens-volleyball/schedule/2026",
-        ["central state"]),
     "Park University (Gilbert)": (
         "https://gilbert.parkathletics.com/sports/mens-volleyball/schedule/2026",
         ["park"]),  # loose on purpose: Park's two campuses are told apart by hand

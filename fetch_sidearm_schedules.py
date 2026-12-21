@@ -16,6 +16,7 @@ Output: prints parsed JSON for each school, and saves to sidearm_games.json
 import json
 import re
 import time
+from datetime import date
 
 import requests
 from bs4 import BeautifulSoup
@@ -69,11 +70,6 @@ SCHOOLS = [
         # moment they publish their first schedule - worth rechecking monthly.
         "url": "https://mercyathletics.com/sports/mens-volleyball/schedule",
     },
-    {
-        "player": "Kaleb Mhiripiri",
-        "school": "Central State University",
-        "url": "https://maraudersports.com/sports/mens-volleyball/schedule/2026",
-    },
 ]
 
 HEADERS = {
@@ -121,7 +117,14 @@ def resolve_current_season(url, games):
     if not m:
         return url, games  # no year in the URL (e.g. Mercy) - nothing to advance
     base, year = m.group(1), int(m.group(2))
+    # Never go past the current season (spring of this year until July,
+    # then next year's): Park Gilbert's /2028 page served last season's
+    # games, which looked "new" and got shown as 2028.
+    today = date.today()
+    newest = today.year + (1 if today.month >= 7 else 0)
     for _ in range(MAX_YEARS_AHEAD):
+        if year + 1 > newest:
+            break
         next_url = f"{base}{year + 1}"
         try:
             next_games = fetch_and_parse(next_url)

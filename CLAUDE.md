@@ -43,7 +43,9 @@ Commits go straight to `main` (no pull-request workflow).
 - **Season auto-advance**: both fetchers check the next season's page each
   run and switch once it has real games (Sidearm: `/schedule/<year+1>`;
   Presto: `/<yyyy-yy>/schedule` returns 404 until posted). A switch emails
-  Tucker. Config URLs don't need bumping by hand.
+  Tucker. Config URLs don't need bumping by hand. Sidearm never advances
+  past the current season (spring of this year until July): Park Gilbert's
+  /2028 page served last season's games and was briefly shown as 2028.
 - **Outage safety**: if a school's fetch errors, or suddenly returns 0 games
   when it had some, the last good games are kept and an error is recorded.
 - **Time zones**: schools list times in their own zone unless labelled

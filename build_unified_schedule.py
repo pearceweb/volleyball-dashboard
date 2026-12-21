@@ -111,7 +111,6 @@ SCHOOL_TZ = {
     "Vassar College": "America/New_York",
     "North Park University": "America/Chicago",
     "Mercy University": "America/New_York",
-    "Central State University": "America/New_York",
     "Olivet Nazarene University": "America/Chicago",
     "Orange Coast College": "America/Los_Angeles",
 }
@@ -127,7 +126,6 @@ SCHOOL_INSTAGRAM = {
     "Vassar College": "vassarmvb",
     "North Park University": "npumensvb",
     "Mercy University": "mercymvbteam",
-    "Central State University": "centralstatemvb",
     "Olivet Nazarene University": "olivetmvb",
     "Orange Coast College": "occmvball",
 }
@@ -284,7 +282,6 @@ SCHOOL_ALIASES = {
     "Vassar College": ["vassar"],
     "North Park University": ["north park"],
     "Mercy University": ["mercy university", "mercy college", "mercy"],
-    "Central State University": ["central state"],
     "Olivet Nazarene University": ["olivet nazarene", "olivet"],
     "Orange Coast College": ["orange coast"],
 }
@@ -390,7 +387,6 @@ SCHOOL_HOME_CITY = {  # for home games listed without a location
     "Vassar College": "Poughkeepsie, NY",
     "North Park University": "Chicago, IL",
     "Mercy University": "Dobbs Ferry, NY",
-    "Central State University": "Wilberforce, OH",
     "Olivet Nazarene University": "Bourbonnais, IL",
     "Orange Coast College": "Costa Mesa, CA",
 }
